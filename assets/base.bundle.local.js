@@ -36602,6 +36602,13 @@ function useAtomValueWithDelay<Value>(
   ]);
 
   // ../../node_modules/.pnpm/lucide-react@0.469.0_react@19.2.4/node_modules/lucide-react/dist/esm/icons/list.js
+  var LayoutGrid = createLucideIcon("LayoutGrid", [
+    ["rect", { width: "7", height: "7", x: "3", y: "3", rx: "1", key: "1g98yp" }],
+    ["rect", { width: "7", height: "7", x: "14", y: "3", rx: "1", key: "6d4xhi" }],
+    ["rect", { width: "7", height: "7", x: "14", y: "14", rx: "1", key: "nxv5o0" }],
+    ["rect", { width: "7", height: "7", x: "3", y: "14", rx: "1", key: "1bb6yr" }]
+  ]);
+
   var List = createLucideIcon("List", [
     ["path", { d: "M3 12h.01", key: "nlz23k" }],
     ["path", { d: "M3 18h.01", key: "1tta3j" }],
@@ -39583,7 +39590,11 @@ function useAtomValueWithDelay<Value>(
   var pagesAtom = ephemeralAtom([]);
   var tocAtom = ephemeralAtom([]);
   var currentSectionIdAtom = ephemeralAtom(null);
-  var currentPageNumberAtom = ephemeralAtom(null);
+  var currentPageNumberAtom = atom((get2) => {
+    const sectionId = get2(currentSectionIdAtom);
+    const index = get2(pagesAtom).findIndex((page) => page.section_id === sectionId);
+    return index < 0 ? null : index + 1;
+  });
 
   // src/features/eli5/components/Eli5Popup.tsx
   var import_jsx_runtime28 = __toESM(require_jsx_runtime(), 1);
@@ -41298,11 +41309,7 @@ function useAtomValueWithDelay<Value>(
   // src/features/sign-language/state/sign-language.atoms.ts
   var currentPageSignLanguageVideoAtom = atom((get2) => {
     const pageNumber = get2(currentPageNumberAtom);
-    const sectionId = get2(currentSectionIdAtom);
-    const pages = get2(pagesAtom);
-    const pageIndex = pageNumber ?? (sectionId ? pages.findIndex((page) => page.section_id === sectionId) + 1 : 0);
-    if (pageIndex < 1) return null;
-    return get2(videoFilesAtom)[`video-${pageIndex}`] ?? null;
+    return pageNumber === null ? null : get2(videoFilesAtom)[`video-${pageNumber}`] ?? null;
   });
 
   // src/features/audio/state/audio.atoms.ts
@@ -41320,71 +41327,47 @@ function useAtomValueWithDelay<Value>(
   var audioElementsAtom = ephemeralAtom([]);
   var timecodeMapAtom = ephemeralAtom({});
 
+  // src/shared/hooks/use-is-mobile.ts
+  var MOBILE_BREAKPOINT = 768;
+  function useIsMobile(breakpoint = MOBILE_BREAKPOINT) {
+    const query = `(max-width: ${breakpoint - 0.02}px)`;
+    const [isMobile, setIsMobile] = (0, import_react13.useState)(() => {
+      if (typeof window === "undefined" || typeof window.matchMedia !== "function")
+        return false;
+      return window.matchMedia(query).matches;
+    });
+    (0, import_react13.useEffect)(() => {
+      if (typeof window === "undefined" || typeof window.matchMedia !== "function")
+        return;
+      const mql = window.matchMedia(query);
+      const onChange = () => setIsMobile(mql.matches);
+      onChange();
+      mql.addEventListener("change", onChange);
+      return () => mql.removeEventListener("change", onChange);
+    }, [query]);
+    return isMobile;
+  }
+
   // src/features/sign-language/components/SLVideo.tsx
   var import_jsx_runtime29 = __toESM(require_jsx_runtime(), 1);
   function SLVideo() {
-    const features = useAtomValue(appConfigAtom).features;
-    const slMode = useAtomValue(signLanguageModeAtom);
+    const { features, bundleVersion } = useAtomValue(appConfigAtom);
+    const [slMode, setSlMode] = useAtom(signLanguageModeAtom);
+    const isMobile = useIsMobile();
     const videoFilename = useAtomValue(currentPageSignLanguageVideoAtom);
-    const activeMedia = useAtomValue(activeMediaAtom);
     const setActiveMedia = useSetAtom(activeMediaAtom);
     const lang = useAtomValue(currentLanguageAtom);
     const { t } = useTranslation();
     const containerRef = (0, import_react13.useRef)(null);
     const videoRef = (0, import_react13.useRef)(null);
-    const handleRef = (0, import_react13.useRef)(null);
+    const dragOffsetRef = (0, import_react13.useRef)(null);
     const [position, setPosition] = useAtom(slVideoPositionAtom);
     const [isDragging, setIsDragging] = (0, import_react13.useState)(false);
     const [aspectRatio, setAspectRatio] = (0, import_react13.useState)(null);
-    const src = features.signLanguage && slMode && videoFilename !== null ? `./content/i18n/${lang}/video/${videoFilename}` : null;
-    const visible = src !== null;
-    (0, import_react13.useEffect)(() => {
-      const el = containerRef.current;
-      const handle = handleRef.current;
-      if (!el || !handle || !visible) return;
-      let cursorOffset = { x: 0, y: 0 };
-      const clamp3 = (next) => {
-        const maxX = window.innerWidth - el.offsetWidth;
-        const maxY = window.innerHeight - el.offsetHeight;
-        return {
-          x: Math.max(0, Math.min(next.x, maxX)),
-          y: Math.max(0, Math.min(next.y, maxY))
-        };
-      };
-      return draggable({
-        element: el,
-        dragHandle: handle,
-        onGenerateDragPreview: ({ nativeSetDragImage }) => {
-          disableNativeDragPreview({ nativeSetDragImage });
-        },
-        onDragStart: ({ location: location2 }) => {
-          const rect = el.getBoundingClientRect();
-          cursorOffset = {
-            x: location2.initial.input.clientX - rect.left,
-            y: location2.initial.input.clientY - rect.top
-          };
-          setIsDragging(true);
-        },
-        onDrag: ({ location: location2 }) => {
-          const next = clamp3({
-            x: location2.current.input.clientX - cursorOffset.x,
-            y: location2.current.input.clientY - cursorOffset.y
-          });
-          el.style.left = `${next.x}px`;
-          el.style.top = `${next.y}px`;
-          el.style.right = "auto";
-          el.style.bottom = "auto";
-        },
-        onDrop: ({ location: location2 }) => {
-          const next = clamp3({
-            x: location2.current.input.clientX - cursorOffset.x,
-            y: location2.current.input.clientY - cursorOffset.y
-          });
-          setPosition(next);
-          setIsDragging(false);
-        }
-      });
-    }, [visible]);
+    const versionParam = bundleVersion ? `?v=${bundleVersion}` : "";
+    const src = features.signLanguage && slMode && videoFilename !== null
+      ? `./content/i18n/${lang}/video/${videoFilename}${versionParam}`
+      : null;
     (0, import_react13.useEffect)(() => {
       setAspectRatio(null);
     }, [src]);
@@ -41392,40 +41375,95 @@ function useAtomValueWithDelay<Value>(
     const positioned = position !== null;
     const baseWidth = 320;
     const videoHeight = aspectRatio ? Math.round(baseWidth / aspectRatio) : Math.round(baseWidth * (3 / 5));
-    const containerHeight = videoHeight + 24;
-    const style = positioned ? {
-      left: position.x,
-      top: position.y,
+    const handleHeight = isMobile ? 44 : 24;
+    const containerHeight = videoHeight + handleHeight;
+    const topClearance = "var(--reader-media-top-clearance, 0px)";
+    const bottomClearance = "var(--reader-media-bottom-clearance, 5rem)";
+    const maxHeight = "max(" + (handleHeight + 44) + "px, calc(100dvh - " + topClearance + " - " + bottomClearance + "))";
+    const positionedStyle = (next) => ({
+      left: "clamp(0px, " + next.x + "px, max(2rem, 100vw - " + baseWidth + "px))",
+      top: "clamp(" + topClearance + ", " + next.y + "px, max(" + topClearance
+        + ", 100dvh - min(" + containerHeight + "px, " + maxHeight + ") - " + bottomClearance + "))",
       right: "auto",
-      bottom: "auto",
-      height: `${containerHeight}px`
-    } : { height: `${containerHeight}px` };
+      bottom: "auto"
+    });
+    const movePlayer = (event) => {
+      const el = containerRef.current;
+      const dragOffset = dragOffsetRef.current;
+      if (!el || dragOffset?.pointerId !== event.pointerId) return;
+      const next = { x: event.clientX - dragOffset.x, y: event.clientY - dragOffset.y };
+      Object.assign(el.style, positionedStyle(next));
+    };
+    const startDrag = (event) => {
+      const el = containerRef.current;
+      if (!el || dragOffsetRef.current || event.button !== 0) return;
+      const bounds = el.getBoundingClientRect();
+      dragOffsetRef.current = { x: event.clientX - bounds.left, y: event.clientY - bounds.top, pointerId: event.pointerId };
+      event.currentTarget.setPointerCapture(event.pointerId);
+      event.preventDefault();
+      setIsDragging(true);
+    };
+    const finishDrag = (event) => {
+      const el = containerRef.current;
+      if (!el || dragOffsetRef.current?.pointerId !== event.pointerId) return;
+      if (event.type === "pointerup") movePlayer(event);
+      const bounds = el.getBoundingClientRect();
+      dragOffsetRef.current = null;
+      setPosition({ x: bounds.left, y: bounds.top });
+      setIsDragging(false);
+    };
+    const style = {
+      height: containerHeight,
+      maxHeight,
+      ...(positioned ? positionedStyle(position) : { bottom: bottomClearance })
+    };
     return /* @__PURE__ */ (0, import_jsx_runtime29.jsxs)(
       "div",
       {
         ref: containerRef,
+        "data-sign-language-player": "",
         style,
         className: cn(
           "fixed w-80 max-w-[calc(100vw-2rem)]",
           "bg-black rounded-lg shadow-lg overflow-hidden z-[49]",
           "transition-shadow",
           isDragging && "shadow-2xl ring-2 ring-primary",
-          !positioned && "bottom-20 right-4"
+          !positioned && "right-4"
         ),
         children: [
           /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
             "div",
             {
-              ref: handleRef,
               role: "button",
-              "aria-label": t("sign-language-drag-handle") || "Drag sign language video",
+              "aria-label": t("sign-language-drag-handle") || "Buruta video ya lugha ya ishara",
               tabIndex: 0,
+              onPointerDown: startDrag,
+              onPointerMove: movePlayer,
+              onPointerUp: finishDrag,
+              onPointerCancel: finishDrag,
+              style: { height: handleHeight, touchAction: "none" },
               className: cn(
-                "h-6 w-full flex items-center justify-center",
-                "bg-black/80 text-white/70 hover:text-white",
-                "cursor-grab active:cursor-grabbing select-none"
+                "w-full flex items-center justify-center",
+                "bg-black/80 text-white/70 hover:text-white select-none",
+                isDragging ? "cursor-grabbing" : "cursor-grab"
               ),
-              children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(GripHorizontal, { className: "w-4 h-4", "aria-hidden": true })
+              children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)("span", {
+                "aria-hidden": true,
+                className: cn("rounded-full bg-white/60", isMobile ? "h-1.5 w-12" : "h-1 w-8")
+              })
+            }
+          ),
+          /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
+            "button",
+            {
+              type: "button",
+              "aria-label": t("close") || "Funga",
+              onClick: () => {
+                videoRef.current?.pause();
+                setSlMode(false);
+              },
+              className: "absolute right-1.5 top-1.5 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-black/70 text-white/80 transition-colors hover:bg-black/90 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+              children: /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(X, { className: "h-4 w-4" })
             }
           ),
           /* @__PURE__ */ (0, import_jsx_runtime29.jsx)(
@@ -41437,14 +41475,15 @@ function useAtomValueWithDelay<Value>(
               muted: true,
               playsInline: true,
               controls: true,
-              onLoadedMetadata: (e) => {
-                const v2 = e.currentTarget;
-                if (v2.videoWidth && v2.videoHeight) {
-                  setAspectRatio(v2.videoWidth / v2.videoHeight);
+              onLoadedMetadata: (event) => {
+                const video = event.currentTarget;
+                if (video.videoWidth && video.videoHeight) {
+                  setAspectRatio(video.videoWidth / video.videoHeight);
                 }
               },
               onPlay: () => setActiveMedia("sign-language"),
-              className: "w-full h-[calc(100%-1.5rem)] object-contain bg-black"
+              style: { height: "calc(100% - " + handleHeight + "px)" },
+              className: "w-full object-contain bg-black"
             },
             src
           )
@@ -41473,115 +41512,119 @@ function useAtomValueWithDelay<Value>(
   // src/features/glossary/lib/highlight.ts
   var HIGHLIGHT_CLASS = "glossary-term";
   var HIGHLIGHT_TAILWIND = "glossary-term bg-emerald-100/80 text-emerald-800 rounded cursor-pointer";
-  var SKIP_PARENT_SELECTOR = "h1, h2, h3, h4, h5, h6, script, style, .glossary-term, .glossary-popup, .activity-text, [data-activity-item]";
-  function escapeRegExp(s) {
-    return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  }
-  function buildTermDescriptors(data) {
-    const items = [];
-    for (const [key, value] of Object.entries(data)) {
-      const baseForm = key.toLowerCase().replace(/[es]?s$/, "");
-      items.push({ text: key, termKey: key, baseForm });
-      for (const v2 of value.variations ?? []) {
-        items.push({
-          text: v2,
-          termKey: key,
-          baseForm: v2.toLowerCase().replace(/[es]?s$/, "")
-        });
+  // Match only pupil-facing text. An inline style or a read-aloud word span is
+  // transparent, but controls, hidden narration and separate blocks are not.
+  var GLOSSARY_SKIP = "script,style,template,noscript,svg,canvas,a[href],button,input,textarea,select,[hidden],[inert],[aria-hidden='true'],.sr-only,.visually-hidden,.hidden,[contenteditable='true'],[data-activity-item],[role='button'],[role='link'],[role='textbox']";
+  var GLOSSARY_BLOCK = "address,article,aside,blockquote,br,caption,dd,div,dl,dt,fieldset,figcaption,figure,footer,form,h1,h2,h3,h4,h5,h6,header,hr,img,li,main,nav,ol,p,pre,section,table,td,th,tr,ul,div.money > b,.book-page170-stack > b";
+  function glossaryRuns(root) {
+    if (!root) return [];
+    const runs = [];
+    let text = "", pieces = [];
+    function finish() {
+      if (text.trim()) runs.push({ text, pieces });
+      text = "";
+      pieces = [];
+    }
+    function visit(node) {
+      if (node.nodeType === 3) {
+        pieces.push({ node, start: text.length });
+        text += node.data;
+        return;
       }
+      if (node.nodeType !== 1) return;
+      if (!node.classList.contains(HIGHLIGHT_CLASS) && node.matches(GLOSSARY_SKIP)) {
+        finish();
+        return;
+      }
+      const boundary = node.matches(GLOSSARY_BLOCK);
+      if (boundary) finish();
+      for (const child of node.childNodes) visit(child);
+      if (boundary) finish();
     }
-    items.sort((a, b) => b.text.length - a.text.length);
-    return items;
+    visit(root);
+    finish();
+    return runs;
   }
-  function isAcceptableTextNode(node) {
-    const parent = node.parentElement;
-    if (!parent) return false;
-    if (parent.closest(SKIP_PARENT_SELECTOR)) return false;
-    return Boolean(node.textContent && node.textContent.trim().length > 0);
+  function glossaryExpression(entry) {
+    const terms = [entry.word, ...entry.variations ?? []].filter((term) => typeof term === "string" && term.trim());
+    if (!terms.length) return /(?!)/gi;
+    const patterns = Array.from(new Set(terms)).sort((a, b) => b.length - a.length).map(
+      (term) => term.trim().split(/\s+/).map((part) => part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+")
+    );
+    return new RegExp("\\b(?:" + patterns.join("|") + ")\\b", "gi");
   }
-  function collectTextNodes(root) {
-    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-      acceptNode: (node) => isAcceptableTextNode(node) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
-    });
-    const nodes = [];
-    let n = walker.nextNode();
-    while (n) {
-      nodes.push(n);
-      n = walker.nextNode();
+  function firstGlossaryMatch(runs, entry) {
+    const re = glossaryExpression(entry);
+    for (const run of runs) {
+      re.lastIndex = 0;
+      const m = re.exec(run.text);
+      if (m) return { run, start: m.index, end: m.index + m[0].length, text: m[0] };
     }
-    return nodes;
+    return null;
+  }
+  // Wrap only the matched text, never replace a styled element, narration id,
+  // or its listeners. A word split by markup is still one keyboard stop.
+  function wrapGlossaryMatch(match, key) {
+    const { run, start, end, text } = match;
+    const spans = [];
+    for (const piece of run.pieces) {
+      const from = Math.max(start - piece.start, 0);
+      const to = Math.min(end - piece.start, piece.node.length);
+      if (to <= from) continue;
+      if (to < piece.node.length) piece.node.splitText(to);
+      const part = from ? piece.node.splitText(from) : piece.node;
+      const span = part.ownerDocument.createElement("span");
+      if (key) {
+        span.className = HIGHLIGHT_TAILWIND;
+        span.style.font = "inherit";
+        span.dataset.glossaryKey = key;
+        if (!spans.length) {
+          span.setAttribute("role", "button");
+          span.tabIndex = 0;
+          span.setAttribute("aria-label", text);
+        }
+      }
+      part.replaceWith(span);
+      span.append(part);
+      spans.push(span);
+    }
+    return spans;
   }
   function applyGlossaryHighlights(data) {
     const content = document.getElementById("content");
     if (!content) return false;
-    const descriptors = buildTermDescriptors(data);
-    if (descriptors.length === 0) return false;
-    const seen = /* @__PURE__ */ new Set();
-    const textNodes = collectTextNodes(content);
-    let highlighted = false;
-    for (const node of textNodes) {
-      const original = node.textContent ?? "";
-      if (!original.trim()) continue;
-      let segments = [{ kind: "text", text: original }];
-      let mutated = false;
-      for (const desc of descriptors) {
-        if (seen.has(desc.baseForm)) continue;
-        const re2 = new RegExp(`\\b${escapeRegExp(desc.text)}\\b`, "i");
-        let didMatch = false;
-        const next = [];
-        for (const seg of segments) {
-          if (didMatch || seg.kind !== "text") {
-            next.push(seg);
-            continue;
-          }
-          const m = seg.text.match(re2);
-          if (!m || m.index === void 0) {
-            next.push(seg);
-            continue;
-          }
-          const before = seg.text.slice(0, m.index);
-          const matched = m[0];
-          const after = seg.text.slice(m.index + matched.length);
-          if (before) next.push({ kind: "text", text: before });
-          next.push({ kind: "term", text: matched, termKey: desc.termKey });
-          if (after) next.push({ kind: "text", text: after });
-          didMatch = true;
-          seen.add(desc.baseForm);
-        }
-        if (didMatch) {
-          segments = next;
-          mutated = true;
+    const sectionId = getDefaultStore().get(currentSectionIdAtom);
+    const descriptors = Object.entries(data)
+      .filter(([, entry]) => !Array.isArray(entry.pages) || entry.pages.includes(sectionId))
+      .map(([key, entry]) => [key, glossaryExpression(entry)]);
+    const seen = new Set();
+    for (const run of glossaryRuns(content)) {
+      const matches = [];
+      for (const [key, re] of descriptors) {
+        if (seen.has(key)) continue;
+        for (const m of run.text.matchAll(re)) {
+          matches.push({ key, run, start: m.index, end: m.index + m[0].length, text: m[0] });
         }
       }
-      if (!mutated) continue;
-      const fragment = document.createDocumentFragment();
-      for (const seg of segments) {
-        if (seg.kind === "text") {
-          fragment.appendChild(document.createTextNode(seg.text));
-        } else {
-          const span = document.createElement("span");
-          span.className = HIGHLIGHT_TAILWIND;
-          span.style.font = "inherit";
-          span.setAttribute("role", "button");
-          span.setAttribute("tabindex", "0");
-          span.setAttribute("data-glossary-key", seg.termKey);
-          span.textContent = seg.text;
-          fragment.appendChild(span);
-        }
+      matches.sort((a, b) => a.start - b.start || b.end - a.end);
+      const selected = [];
+      let end = 0;
+      for (const match of matches) {
+        if (match.start < end || seen.has(match.key)) continue;
+        seen.add(match.key);
+        selected.push(match);
+        end = match.end;
       }
-      node.parentNode?.replaceChild(fragment, node);
-      highlighted = true;
+      // Right to left keeps the original text-node offsets valid as we split.
+      for (const match of selected.reverse()) wrapGlossaryMatch(match, match.key);
     }
-    return highlighted;
+    return seen.size > 0;
   }
   function removeGlossaryHighlights() {
     const content = document.getElementById("content");
     if (!content) return;
     const spans = content.querySelectorAll(`.${HIGHLIGHT_CLASS}`);
-    spans.forEach((span) => {
-      const text = document.createTextNode(span.textContent ?? "");
-      span.parentNode?.replaceChild(text, span);
-    });
+    spans.forEach((span) => span.replaceWith(...span.childNodes));
     content.normalize();
   }
 
@@ -41594,18 +41637,18 @@ function useAtomValueWithDelay<Value>(
   function useGlossaryHighlighter() {
     const data = useAtomValue(glossaryDataAtom);
     const enabled = useAtomValue(glossaryModeAtom);
+    const ready = useAtomValue(dockReadyAtom);
     (0, import_react14.useEffect)(() => {
-      if (!enabled) {
-        removeGlossaryHighlights();
-        return;
-      }
-      if (Object.keys(data).length === 0) return;
+      if (!ready || Object.keys(data).length === 0) return;
       removeGlossaryHighlights();
-      applyGlossaryHighlights(data);
+      if (enabled) applyGlossaryHighlights(data);
+      // Locate only after the final highlight nodes exist, or bootstrap can
+      // replace the focused word immediately after following a glossary link.
+      processGlossaryLocateHint();
       return () => {
         removeGlossaryHighlights();
       };
-    }, [enabled, data]);
+    }, [ready, enabled, data]);
   }
 
   // src/features/glossary/components/GlossaryHighlighter.tsx
@@ -41674,7 +41717,7 @@ function useAtomValueWithDelay<Value>(
       if (!enabled) return;
       const handler = (event) => {
         const target = event.target;
-        if (!target) return;
+        if (!(target instanceof Element)) return;
         const span = target.closest(".glossary-term[data-glossary-key]");
         if (!span) return;
         event.preventDefault();
@@ -41684,8 +41727,20 @@ function useAtomValueWithDelay<Value>(
         setActiveKey(key);
         refreshAnchor();
       };
+      const onKey = (event) => {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        const term = event.target.closest?.(".glossary-term[role='button']");
+        if (!term) return;
+        event.preventDefault();
+        event.stopPropagation();
+        if (!event.repeat) term.click();
+      };
       document.addEventListener("click", handler);
-      return () => document.removeEventListener("click", handler);
+      document.addEventListener("keydown", onKey, true);
+      return () => {
+        document.removeEventListener("click", handler);
+        document.removeEventListener("keydown", onKey, true);
+      };
     }, [enabled, data, refreshAnchor]);
     (0, import_react15.useEffect)(() => {
       if (!open || !activeKey) return;
@@ -41868,19 +41923,157 @@ function useAtomValueWithDelay<Value>(
 
   // src/features/dock/components/DockPanel.tsx
   var import_jsx_runtime34 = __toESM(require_jsx_runtime(), 1);
+  function Sheet({ ...props }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(index_parts_exports3.Root, { "data-slot": "sheet", ...props });
+  }
+  function SheetPortal({ ...props }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(index_parts_exports3.Portal, { "data-slot": "sheet-portal", ...props });
+  }
+  function SheetOverlay({ className, ...props }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
+      index_parts_exports3.Backdrop,
+      {
+        "data-slot": "sheet-overlay",
+        className: cn(
+          "fixed inset-0 z-50 bg-transparent transition-opacity duration-150 data-ending-style:opacity-0 data-starting-style:opacity-0",
+          className
+        ),
+        ...props
+      }
+    );
+  }
+  function SheetContent({
+    className,
+    children,
+    side = "right",
+    showCloseButton = true,
+    container,
+    overlayClassName,
+    ...props
+  }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(SheetPortal, { container, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(SheetOverlay, { className: overlayClassName }),
+      /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
+        index_parts_exports3.Popup,
+        {
+          "data-slot": "sheet-content",
+          "data-side": side,
+          className: cn(
+            "fixed z-50 flex flex-col gap-4 bg-popover bg-clip-padding text-sm text-popover-foreground shadow-lg transition duration-200 ease-in-out",
+            className
+          ),
+          ...props,
+          children: [
+            children,
+            showCloseButton && /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(index_parts_exports3.Close, { "data-slot": "sheet-close", render: /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(Button3, { variant: "ghost", className: "absolute top-3 right-3", size: "icon-sm", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(X, {}),
+              /* @__PURE__ */ (0, import_jsx_runtime34.jsx)("span", { className: "sr-only", children: "Close" })
+            ] }) })
+          ]
+        }
+      )
+    ] });
+  }
+  function SheetTitle({ className, ...props }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
+      index_parts_exports3.Title,
+      {
+        "data-slot": "sheet-title",
+        className: cn(
+          "cn-font-heading text-base font-medium text-foreground",
+          className
+        ),
+        ...props
+      }
+    );
+  }
+
+  function InlineBar({ children }) {
+    const { isTop } = useDockContext();
+    const barRef = (0, import_react13.useRef)(null);
+    (0, import_react13.useLayoutEffect)(() => {
+      const el = barRef.current;
+      if (!el) return;
+      const root = document.documentElement;
+      const property = "--reader-inline-audio-height";
+      const updateHeight = () => root.style.setProperty(property, el.offsetHeight + "px");
+      updateHeight();
+      const observer = new ResizeObserver(updateHeight);
+      observer.observe(el);
+      return () => {
+        observer.disconnect();
+        root.style.removeProperty(property);
+      };
+    }, []);
+    const offset4 = "calc(env(safe-area-inset-bottom) + var(--dock-height, 80px) + 0.75rem)";
+    const topOffset = "calc(env(safe-area-inset-top) + var(--dock-height, 80px) + 0.75rem)";
+    return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
+      "div",
+      {
+        ref: barRef,
+        "data-reader-inline-audio": "",
+        className: "fixed left-1/2 z-[54] flex -translate-x-1/2 items-center justify-center rounded-full border bg-popover/95 text-popover-foreground shadow-lg ring-1 ring-border backdrop-blur-md supports-[backdrop-filter]:bg-popover/85",
+        style: isTop ? { top: topOffset } : { bottom: offset4 },
+        children
+      }
+    );
+  }
   function DockPanel({
     open,
     onClose,
     anchor,
     side = "top",
-    children
+    label,
+    children,
+    mobileVariant = "sheet",
+    persistent = false
   }) {
+    const isMobile = useIsMobile();
+    if (isMobile && mobileVariant === "inline") {
+      if (!open) return null;
+      const container = getChromePortalContainer();
+      return container ? (0, import_react_dom.createPortal)(/* @__PURE__ */ (0, import_jsx_runtime34.jsx)(InlineBar, { children }), container) : /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(InlineBar, { children });
+    }
+    if (isMobile) {
+      return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
+        Sheet,
+        {
+          open,
+          onOpenChange: (next) => {
+            if (!next) onClose();
+          },
+          children: /* @__PURE__ */ (0, import_jsx_runtime34.jsxs)(
+            SheetContent,
+            {
+              "data-dock-panel": "",
+              side: "bottom",
+              showCloseButton: false,
+              container: getChromePortalContainer() ?? void 0,
+              overlayClassName: "z-[60]",
+              className: "z-[60] flex flex-col gap-0 overflow-hidden rounded-t-2xl p-0",
+              children: [
+                /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
+                  "div",
+                  {
+                    "aria-hidden": true,
+                    className: "mx-auto mt-2 h-1.5 w-10 shrink-0 rounded-full bg-muted-foreground/25"
+                  }
+                ),
+                label ? /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(SheetTitle, { className: "sr-only", children: label }) : null,
+                children
+              ]
+            }
+          )
+        }
+      );
+    }
     return /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(
       Popover,
       {
         open,
         onOpenChange: (next, eventDetails) => {
           if (next) return;
+          if (persistent) return;
           if (eventDetails.reason === "outside-press" && eventDetails.event && eventDetails.event.target?.closest(
             "[data-dock-trigger]"
           )) {
@@ -44559,7 +44752,9 @@ function useAtomValueWithDelay<Value>(
   // src/features/dock/components/DockLayout.tsx
   var import_jsx_runtime46 = __toESM(require_jsx_runtime(), 1);
   function Container({ children, className, ...props }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime46.jsx)("div", { className: cn("w-[var(--dock-width,30rem)] max-w-xl p-4 h-[clamp(20rem,calc(100vh-7rem),600px)] flex flex-col gap-2", className), ...props, children });
+    const isMobile = useIsMobile();
+    const base = isMobile ? "w-full max-w-none p-4 flex flex-col gap-2" : "w-[var(--dock-width,30rem)] max-w-xl p-4 h-[clamp(20rem,calc(100vh-7rem),600px)] flex flex-col gap-2";
+    return /* @__PURE__ */ (0, import_jsx_runtime46.jsx)("div", { "data-reader-dock-content": "", className: cn(base, className), ...props, children });
   }
   function Title({ children, className, ...props }) {
     return /* @__PURE__ */ (0, import_jsx_runtime46.jsx)("h4", { className: cn("text-lg font-medium leading-tight break-words", className), ...props, children });
@@ -44593,7 +44788,12 @@ function useAtomValueWithDelay<Value>(
     const pages = useAtomValue(pagesAtom);
     const currentSectionId = useAtomValue(currentSectionIdAtom);
     const [tab, setTab] = useAtom(activeNavTabAtom);
+    const setDockMenuValue = useSetAtom(dockMenuValueAtom);
     const { t } = useTranslation();
+    const navigate = (href) => {
+      setDockMenuValue("");
+      window.location.href = href;
+    };
     const tocEntries = (0, import_react18.useMemo)(
       () => toc.length > 0 ? toc : pages.map((p) => ({
         section_id: p.section_id,
@@ -44626,13 +44826,14 @@ function useAtomValueWithDelay<Value>(
               /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TabsTrigger, { value: "toc", children: t("toc-title") || "Contents" }),
               /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TabsTrigger, { value: "pages", children: t("nav-page-tab-label") || "Page list" })
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TabsContent, { value: "toc", className: "min-h-0", children: /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(ScrollArea, { className: "h-full", children: /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TocList, { entries: filteredTocEntries, currentSectionId }) }) }),
+            /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TabsContent, { value: "toc", className: "min-h-0", children: /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(ScrollArea, { className: "h-full", children: /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TocList, { entries: filteredTocEntries, currentSectionId, navigate }) }) }),
             /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(TabsContent, { value: "pages", className: "min-h-0", children: /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(ScrollArea, { className: "h-full", children: /* @__PURE__ */ (0, import_jsx_runtime47.jsx)(
               PageList,
               {
                 pages,
                 toc,
                 currentSectionId,
+                navigate,
                 printPageLabel: t("print-page-label") || "Print Page",
                 coverLabel: t("cover-label") || "Cover"
               }
@@ -44644,7 +44845,8 @@ function useAtomValueWithDelay<Value>(
   }
   function TocList({
     entries,
-    currentSectionId
+    currentSectionId,
+    navigate
   }) {
     return /* @__PURE__ */ (0, import_jsx_runtime47.jsx)("ul", { className: "py-1", children: entries.map((entry) => {
       const active = entry.section_id === currentSectionId;
@@ -44653,9 +44855,7 @@ function useAtomValueWithDelay<Value>(
         {
           type: "button",
           title: entry.title,
-          onClick: () => {
-            window.location.href = entry.href;
-          },
+          onClick: () => navigate(entry.href),
           className: cn(
             "w-full text-left rounded-md px-2.5 py-1.5 text-base",
             "hover:bg-accent hover:text-accent-foreground",
@@ -44675,6 +44875,7 @@ function useAtomValueWithDelay<Value>(
     pages,
     toc,
     currentSectionId,
+    navigate,
     printPageLabel,
     coverLabel
   }) {
@@ -44714,9 +44915,7 @@ function useAtomValueWithDelay<Value>(
           "button",
           {
             type: "button",
-            onClick: () => {
-              window.location.href = page.href;
-            },
+            onClick: () => navigate(page.href),
             "aria-label": ariaLabel,
             title: ariaLabel,
             "aria-current": active ? "page" : void 0,
@@ -44754,6 +44953,7 @@ function useAtomValueWithDelay<Value>(
     const toc = useAtomValue(tocAtom);
     const currentSectionId = useAtomValue(currentSectionIdAtom);
     const { popoverSide } = useDockContext();
+    const isMobile = useIsMobile();
     const triggerRef = (0, import_react19.useRef)(null);
     const activeTitle = (0, import_react19.useMemo)(() => {
       const entry = toc.find((e) => e.section_id === currentSectionId);
@@ -44784,13 +44984,13 @@ function useAtomValueWithDelay<Value>(
                   "disabled:opacity-30 disabled:hover:bg-transparent",
                   "data-[state=open]:bg-accent data-[state=open]:text-accent-foreground",
                   "aria-pressed:bg-accent aria-pressed:text-accent-foreground",
-                  "h-11 gap-3 px-3 max-w-64",
+                  isMobile ? "h-11 w-11 justify-center" : "h-11 gap-3 px-3 max-w-64",
                   className
                 ),
                 onClick: () => toggle("toc"),
                 children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime48.jsx)(List, { className: "size-6" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime48.jsx)("span", { className: "text-base text-left font-medium truncate w-full", children: displayTitle })
+                  /* @__PURE__ */ (0, import_jsx_runtime48.jsx)(List, { className: "size-6 shrink-0" }),
+                  !isMobile ? /* @__PURE__ */ (0, import_jsx_runtime48.jsx)("span", { className: "text-base text-left font-medium truncate w-full", children: displayTitle }) : null
                 ]
               }
             )
@@ -44804,6 +45004,7 @@ function useAtomValueWithDelay<Value>(
           open: pressed,
           onClose: () => setValue(""),
           anchor: triggerRef,
+          label,
           side: popoverSide,
           children: /* @__PURE__ */ (0, import_jsx_runtime48.jsx)(TocContent, {})
         }
@@ -45163,8 +45364,8 @@ function useAtomValueWithDelay<Value>(
     volumeRef.current = volume;
     const items = (0, import_react20.useMemo)(() => {
       const all = gatherPlayableItems(audioFiles, translations, easyReadMode);
-      if (describeImagesMode) return all;
-      return all.filter((item) => item.el.tagName.toLowerCase() !== "img");
+      if (describeImagesMode || document.querySelector("#content > .book-cover-art")) return all;
+      return all.filter(({ id, el }) => !el.matches("img") && !/_im\d+(?:_|$)/i.test(id));
     }, [audioFiles, translations, easyReadMode, describeImagesMode]);
     const teardownActive = (0, import_react20.useCallback)(() => {
       const active = activeRef.current;
@@ -46106,63 +46307,71 @@ function useAtomValueWithDelay<Value>(
   // src/features/glossary/lib/locate.ts
   var FLASH_CLASS = "glossary-flash";
   var FLASH_DURATION_MS = 3500;
-  var SKIP_PARENT_SELECTOR2 = "script, style, .glossary-flash, .glossary-popup";
   function locateGlossaryTerm(entry) {
-    if (typeof document === "undefined") return false;
     const content = document.getElementById("content");
     if (!content) return false;
-    const existing = content.querySelector(
-      `.glossary-term[data-glossary-key="${cssEscape(entry.word)}"]`
-    );
-    if (existing) {
-      flash(existing, false);
+    const existing = Array.from(content.querySelectorAll(
+      '.glossary-term[data-glossary-key="' + cssEscape(entry.word) + '"]'
+    ));
+    if (existing.length) {
+      flashGlossary(existing, false);
       return true;
     }
-    const candidates = sortedCandidates(entry);
-    const wrapped = wrapFirstMatch(content, candidates);
-    if (!wrapped) return false;
-    flash(wrapped, true);
+    const match = firstGlossaryMatch(glossaryRuns(content), entry);
+    if (match) {
+      flashGlossary(wrapGlossaryMatch(match), true);
+      return true;
+    }
+    const image = findGlossaryImage(content, entry);
+    if (!image) return false;
+    flashGlossary([image], false);
     return true;
   }
+  function findGlossaryImage(content, entry) {
+    if (!content) return null;
+    const pattern = glossaryExpression(entry);
+    return Array.from(content.querySelectorAll("img[alt]")).find((image) => {
+      const excluded = image.closest(GLOSSARY_SKIP);
+      return (!excluded || !content.contains(excluded) || excluded === content) && image.alt.search(pattern) >= 0;
+    }) ?? null;
+  }
   function isGlossaryTermOnPage(entry) {
-    if (typeof document === "undefined") return false;
     const content = document.getElementById("content");
-    if (!content) return false;
-    if (content.querySelector(
-      `.glossary-term[data-glossary-key="${cssEscape(entry.word)}"]`
-    )) {
-      return true;
-    }
-    return matchesAny(content.textContent ?? "", entry);
+    return Boolean(firstGlossaryMatch(glossaryRuns(content), entry) || findGlossaryImage(content, entry));
   }
   async function findPageWithGlossaryTerm(entry, pages) {
-    const candidates = sortedCandidates(entry);
-    if (candidates.length === 0 || pages.length === 0) return null;
-    const re2 = buildBoundaryRegExp(candidates);
-    const results = await Promise.all(
-      pages.map(async (p) => {
-        try {
-          const res = await fetch(p.href);
-          if (!res.ok) return null;
-          const html = await res.text();
-          return re2.test(html) ? p : null;
-        } catch {
-          return null;
-        }
-      })
-    );
-    return results.find((r2) => r2 !== null) ?? null;
+    // Published section IDs also work under file:// and avoid downloading the
+    // entire book. Navigate only to hrefs from the reader's own spine.
+    if (Array.isArray(entry.pages)) {
+      const listed = new Set(entry.pages);
+      return pages.find((page) => listed.has(page.section_id)) ?? null;
+    }
+    for (const page of pages) {
+      try {
+        const response = await fetch(page.href);
+        if (!response.ok) continue;
+        const doc = new DOMParser().parseFromString(await response.text(), "text/html");
+        if (firstGlossaryMatch(glossaryRuns(doc.getElementById("content")), entry)) return page;
+      } catch {
+        // Try the next section when an older, unindexed book is incomplete.
+      }
+    }
+    return null;
   }
-  function flash(el, unwrap) {
-    el.classList.add(FLASH_CLASS);
-    scrollIntoViewWithRetry(el);
+  function flashGlossary(spans, unwrap) {
+    if (!spans.length) return;
+    for (const span of spans) span.classList.add(FLASH_CLASS);
+    const target = spans[0];
+    if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+    scrollIntoViewWithRetry(spans[0]);
     window.setTimeout(() => {
-      el.classList.remove(FLASH_CLASS);
-      if (unwrap) {
-        const parent = el.parentNode;
-        if (!parent) return;
-        parent.replaceChild(document.createTextNode(el.textContent ?? ""), el);
-        parent.normalize?.();
+      for (const span of spans) {
+        span.classList.remove(FLASH_CLASS);
+        if (!unwrap) continue;
+        const remove = () => span.replaceWith(...span.childNodes);
+        if (span === document.activeElement) span.addEventListener("blur", remove, { once: true });
+        else remove();
       }
     }, FLASH_DURATION_MS);
   }
@@ -46174,59 +46383,6 @@ function useAtomValueWithDelay<Value>(
       const fullyVisible = rect.top >= 0 && rect.bottom <= window.innerHeight;
       if (!fullyVisible) el.scrollIntoView(opts);
     }, 500);
-  }
-  function wrapFirstMatch(root, terms) {
-    for (const term of terms) {
-      const re2 = new RegExp(`\\b${escapeRegExp2(term)}\\b`, "i");
-      const span = walkAndWrap(root, re2);
-      if (span) return span;
-    }
-    return null;
-  }
-  function walkAndWrap(root, re2) {
-    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-      acceptNode: (node2) => {
-        const parent2 = node2.parentElement;
-        if (!parent2) return NodeFilter.FILTER_REJECT;
-        if (parent2.closest(SKIP_PARENT_SELECTOR2)) return NodeFilter.FILTER_REJECT;
-        const text = node2.textContent;
-        if (!text || !text.trim()) return NodeFilter.FILTER_REJECT;
-        return re2.test(text) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
-      }
-    });
-    const node = walker.nextNode();
-    if (!node || !node.parentNode) return null;
-    const original = node.textContent ?? "";
-    const m = original.match(re2);
-    if (!m || m.index === void 0) return null;
-    const before = original.slice(0, m.index);
-    const matched = m[0];
-    const after = original.slice(m.index + matched.length);
-    const span = document.createElement("span");
-    span.textContent = matched;
-    const parent = node.parentNode;
-    if (before) parent.insertBefore(document.createTextNode(before), node);
-    parent.insertBefore(span, node);
-    if (after) parent.insertBefore(document.createTextNode(after), node);
-    parent.removeChild(node);
-    return span;
-  }
-  function sortedCandidates(entry) {
-    return [entry.word, ...entry.variations ?? []].sort(
-      (a, b) => b.length - a.length
-    );
-  }
-  function buildBoundaryRegExp(candidates) {
-    const escaped = candidates.map(escapeRegExp2).join("|");
-    return new RegExp(`\\b(?:${escaped})\\b`, "i");
-  }
-  function matchesAny(haystack, entry) {
-    const candidates = sortedCandidates(entry);
-    if (candidates.length === 0) return false;
-    return buildBoundaryRegExp(candidates).test(haystack);
-  }
-  function escapeRegExp2(s) {
-    return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   }
   function cssEscape(value) {
     if (typeof CSS !== "undefined" && typeof CSS.escape === "function") {
@@ -46249,12 +46405,26 @@ function useAtomValueWithDelay<Value>(
     if (!selected) return null;
     const entry = data[selected];
     if (!entry) return null;
-    const handleLocate = async () => {
+    const handleLocate = async (event) => {
       if (locating) return;
-      if (isGlossaryTermOnPage(entry)) {
+      const onCurrentPage = Array.isArray(entry.pages)
+        ? entry.pages.includes(currentSectionId)
+        : isGlossaryTermOnPage(entry);
+      if (onCurrentPage) {
+        const panel = event.currentTarget.closest("[data-dock-panel]");
         setDockMenuValue("");
         setSelected(null);
-        requestAnimationFrame(() => locateGlossaryTerm(entry));
+        // The animated panel first restores focus to its dock trigger. Move
+        // to the requested lesson word only after that panel has unmounted.
+        const finish = () => requestAnimationFrame(() => locateGlossaryTerm(entry));
+        if (panel?.isConnected) {
+          const observer = new MutationObserver(() => {
+            if (panel.isConnected) return;
+            observer.disconnect();
+            finish();
+          });
+          observer.observe(document.body, { childList: true, subtree: true });
+        } else finish();
         return;
       }
       setLocating(true);
@@ -46266,6 +46436,8 @@ function useAtomValueWithDelay<Value>(
         setLocating(false);
         return;
       }
+      setSelected(null);
+      setDockMenuValue("");
       window.location.href = `${target.href}#glossary=${encodeURIComponent(entry.word)}`;
     };
     return /* @__PURE__ */ (0, import_jsx_runtime54.jsxs)(
@@ -46293,8 +46465,7 @@ function useAtomValueWithDelay<Value>(
               "span",
               {
                 className: "text-3xl shrink-0",
-                role: "img",
-                "aria-label": `Symbol for ${entry.word}`,
+                "aria-hidden": true,
                 children: entry.emoji
               }
             ) : null,
@@ -46362,23 +46533,16 @@ function useAtomValueWithDelay<Value>(
     const data = useAtomValue(glossaryDataAtom);
     const [glossaryMode, setGlossaryMode] = useAtom(glossaryModeAtom);
     const [tab, setTab] = useAtom(activeGlossaryTabAtom);
-    const filter = useAtomValue(glossaryFilterAtom);
+    const [filter, setFilter] = useAtom(glossaryFilterAtom);
+    const currentSectionId = useAtomValue(currentSectionIdAtom);
     const [selected, setSelected] = useAtom(selectedGlossaryTermAtom);
     const allTerms = (0, import_react24.useMemo)(
       () => Object.values(data).sort((a, b) => a.word.localeCompare(b.word)),
       [data]
     );
-    const pageTerms = (0, import_react24.useMemo)(() => {
-      if (typeof document === "undefined") return [];
-      const content = document.getElementById("content");
-      if (!content) return [];
-      const haystack = (content.textContent ?? "").toLowerCase();
-      if (!haystack.trim()) return [];
-      return allTerms.filter((entry) => {
-        const candidates = [entry.word, ...entry.variations ?? []];
-        return candidates.some((c) => haystack.includes(c.toLowerCase()));
-      });
-    }, [allTerms]);
+    const pageTerms = (0, import_react24.useMemo)(() => new Set(allTerms.filter((entry) =>
+      Array.isArray(entry.pages) ? entry.pages.includes(currentSectionId) : isGlossaryTermOnPage(entry)
+    )), [allTerms, currentSectionId]);
     const filteredBookTerms = (0, import_react24.useMemo)(() => {
       const q = filter.trim().toLowerCase();
       if (!q) return allTerms;
@@ -46403,7 +46567,10 @@ function useAtomValueWithDelay<Value>(
           }
         )
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime55.jsx)(DockContent.Search, { className: "text-lg font-semibold" }),
+      /* @__PURE__ */ (0, import_jsx_runtime55.jsx)(DockContent.Search, {
+        value: filter,
+        onChange: (event) => setFilter(event.target.value)
+      }),
       /* @__PURE__ */ (0, import_jsx_runtime55.jsxs)(
         Tabs,
         {
@@ -46420,7 +46587,7 @@ function useAtomValueWithDelay<Value>(
             /* @__PURE__ */ (0, import_jsx_runtime55.jsx)(TabsContent, { value: "page", className: "min-h-0", children: /* @__PURE__ */ (0, import_jsx_runtime55.jsx)(ScrollArea, { className: "h-full", children: /* @__PURE__ */ (0, import_jsx_runtime55.jsx)(
               ListItems,
               {
-                entries: pageTerms,
+                entries: filteredBookTerms.filter((entry) => pageTerms.has(entry)),
                 filter,
                 onSelect: setSelected
               }
@@ -50665,6 +50832,7 @@ function useAtomValueWithDelay<Value>(
     return /* @__PURE__ */ (0, import_jsx_runtime73.jsxs)(
       DockContent,
       {
+        "data-reader-audio-controls": "",
         role: "group",
         "aria-label": t("read-aloud-toolbar-label") || "Read aloud controls",
         className: "h-auto flex-row items-center justify-center gap-1 p-1.5 w-fit",
@@ -50940,6 +51108,7 @@ function useAtomValueWithDelay<Value>(
   var import_jsx_runtime77 = __toESM(require_jsx_runtime(), 1);
   function DockLayoutPicker() {
     const { t } = useTranslation();
+    const isMobile = useIsMobile();
     const [position, setPosition] = useAtom(dockPositionAtom);
     const [width, setWidth] = useAtom(dockWidthAtom);
     const [align, setAlign] = useAtom(dockAlignAtom);
@@ -50971,30 +51140,32 @@ function useAtomValueWithDelay<Value>(
           onChange: setPos
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime77.jsx)(
-        SegmentedRow,
-        {
-          label: t("dock-width-label") || "Width",
-          value: dockWidth,
-          options: [
-            { value: "compact", label: t("dock-width-compact") || "Compact" },
-            { value: "full", label: t("dock-width-full") || "Full" }
-          ],
-          onChange: setW
-        }
-      ),
-      /* @__PURE__ */ (0, import_jsx_runtime77.jsx)(
-        SegmentedRow,
-        {
-          label: t("dock-align-label") || "Alignment",
-          value: dockAlign,
-          options: [
-            { value: "center", label: t("dock-align-center") || "Center" },
-            { value: "spread", label: t("dock-align-spread") || "Spread" }
-          ],
-          onChange: setA
-        }
-      )
+      !isMobile ? /* @__PURE__ */ (0, import_jsx_runtime77.jsxs)(import_jsx_runtime77.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime77.jsx)(
+          SegmentedRow,
+          {
+            label: t("dock-width-label") || "Width",
+            value: dockWidth,
+            options: [
+              { value: "compact", label: t("dock-width-compact") || "Compact" },
+              { value: "full", label: t("dock-width-full") || "Full" }
+            ],
+            onChange: setW
+          }
+        ),
+        /* @__PURE__ */ (0, import_jsx_runtime77.jsx)(
+          SegmentedRow,
+          {
+            label: t("dock-align-label") || "Alignment",
+            value: dockAlign,
+            options: [
+              { value: "center", label: t("dock-align-center") || "Center" },
+              { value: "spread", label: t("dock-align-spread") || "Spread" }
+            ],
+            onChange: setA
+          }
+        )
+      ] }) : null
     ] }) });
   }
 
@@ -51091,6 +51262,7 @@ function useAtomValueWithDelay<Value>(
   var import_jsx_runtime80 = __toESM(require_jsx_runtime(), 1);
   function SettingsTab() {
     const { t } = useTranslation();
+    const isMobile = useIsMobile();
     const config = useAtomValue(appConfigAtom);
     const features = config.features;
     const dockLayoutLocked = isSettingLocked(config, "dockLayout");
@@ -51235,7 +51407,7 @@ function useAtomValueWithDelay<Value>(
           }
         }
       ) }) : null,
-      /* @__PURE__ */ (0, import_jsx_runtime80.jsx)(KeyboardShortcutsSection, {})
+      !isMobile ? /* @__PURE__ */ (0, import_jsx_runtime80.jsx)(KeyboardShortcutsSection, {}) : null
     ] });
   }
 
@@ -51251,21 +51423,165 @@ function useAtomValueWithDelay<Value>(
 
   // src/features/dock/components/DockMenu.tsx
   var import_jsx_runtime82 = __toESM(require_jsx_runtime(), 1);
+  function DockMobileTools({
+    tools,
+    label
+  }) {
+    const [open, setOpen] = (0, import_react29.useState)(false);
+    return /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)(import_jsx_runtime82.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
+        DockIconButton,
+        {
+          ariaLabel: label,
+          pressed: open,
+          onClick: () => setOpen(true),
+          children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(LayoutGrid, {})
+        }
+      ),
+      /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(Sheet, { open, onOpenChange: setOpen, children: /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)(
+        SheetContent,
+        {
+          side: "bottom",
+          showCloseButton: false,
+          container: getChromePortalContainer() ?? void 0,
+          overlayClassName: "z-[60]",
+          "data-reader-tools-sheet": "",
+          className: "z-[60] gap-3 overflow-auto rounded-t-2xl p-4",
+          children: [
+            /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
+              "div",
+              {
+                "aria-hidden": true,
+                className: "mx-auto h-1.5 w-10 shrink-0 rounded-full bg-muted-foreground/25"
+              }
+            ),
+            /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(SheetTitle, { className: "text-base", children: label }),
+            /* @__PURE__ */ (0, import_jsx_runtime82.jsx)("div", { "data-reader-tool-columns": tools.length === 3 ? 3 : 2, className: "flex flex-wrap justify-center gap-2", children: tools.map((tool) => {
+              const Icon2 = tool.icon;
+              return /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)(
+                "button",
+                {
+                  type: "button",
+                  "aria-pressed": tool.active,
+                  onClick: () => {
+                    tool.onSelect();
+                    if (!tool.keepOpen) setOpen(false);
+                  },
+                  className: cn(
+                    "flex flex-col items-center justify-center gap-1.5 rounded-xl p-3 text-center transition-colors",
+                    "text-foreground/80 hover:bg-accent hover:text-accent-foreground",
+                    "focus:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                    tool.active && "bg-accent text-accent-foreground"
+                  ),
+                  children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(Icon2, { className: "size-6" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime82.jsx)("span", { className: "text-sm font-medium leading-tight", children: tool.label })
+                  ]
+                },
+                tool.key
+              );
+            }) })
+          ]
+        }
+      ) })
+    ] });
+  }
+
   function DockMenu({ className }) {
     const features = useAtomValue(appConfigAtom).features;
     const [value, setValue] = useAtom(dockMenuValueAtom);
     const [signLanguage, setSignLanguage] = useAtom(signLanguageModeAtom);
+    const glossaryHighlight = useAtomValue(glossaryModeAtom);
+    const easyRead = useAtomValue(easyReadModeAtom);
     const hasPageSignLanguageVideo = Boolean(
       useAtomValue(currentPageSignLanguageVideoAtom)
     );
     const { t } = useTranslation();
     const { popoverSide: side } = useDockContext();
+    const isMobile = useIsMobile();
+    const readAloud = useAtomValue(readAloudModeAtom);
+    const setReadAloud = useSetAtom(readAloudModeAtom);
+    const setPlayBarVisible = useSetAtom(playBarVisibleAtom);
+    const { isPlaying, play, stop } = useAudioPlayerContext();
     const glossaryBtnRef = (0, import_react29.useRef)(null);
+    const audioBtnRef = (0, import_react29.useRef)(null);
     const languageBtnRef = (0, import_react29.useRef)(null);
     const settingsBtnRef = (0, import_react29.useRef)(null);
-    const toggle = (next) => setValue((prev) => prev === next ? "" : next);
+    const toggle = (0, import_react29.useCallback)(
+      (next) => setValue((prev) => prev === next ? "" : next),
+      [setValue]
+    );
+    const toggleReadAloud = (0, import_react29.useCallback)(() => {
+      if (readAloud) {
+        stop();
+        setReadAloud(false);
+        setPlayBarVisible(false);
+      } else {
+        setPlayBarVisible(true);
+        setReadAloud(true);
+        play();
+      }
+    }, [readAloud, stop, setReadAloud, setPlayBarVisible, play]);
+    const showSignLanguage = features.signLanguage && hasPageSignLanguageVideo;
+    const toggleSignLanguage = (0, import_react29.useCallback)(() => {
+      const next = !signLanguage;
+      trackToggleEvent("SignLanguage", next);
+      setSignLanguage(next);
+    }, [signLanguage, setSignLanguage]);
+    const tools = (0, import_react29.useMemo)(
+      () => [
+        features.glossary && {
+          key: "glossary",
+          label: t("glossary-label") || "Glossary",
+          icon: BookOpen,
+          active: glossaryHighlight,
+          onSelect: () => toggle("glossary")
+        },
+        features.readAloud && {
+          key: "audio",
+          label: t("tts-label") || "Text to speech",
+          icon: readAloud ? Volume2 : VolumeX,
+          active: readAloud,
+          onSelect: toggleReadAloud
+        },
+        showSignLanguage && {
+          key: "sign-language",
+          label: t("sign-language-label") || "Sign language",
+          icon: Hand,
+          active: signLanguage,
+          onSelect: toggleSignLanguage
+        },
+        {
+          key: "language",
+          label: t("language-label") || "Language",
+          icon: Languages,
+          active: easyRead,
+          onSelect: () => toggle("language")
+        },
+        {
+          key: "settings",
+          label: t("sidebar-settings") || "Settings",
+          icon: Settings,
+          active: false,
+          onSelect: () => toggle("settings")
+        }
+      ].filter(Boolean),
+      [
+        features.glossary,
+        features.readAloud,
+        showSignLanguage,
+        glossaryHighlight,
+        readAloud,
+        signLanguage,
+        easyRead,
+        t,
+        toggle,
+        toggleReadAloud,
+        toggleSignLanguage
+      ]
+    );
     return /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)(import_jsx_runtime82.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)("div", { className: cn("flex items-center justify-end gap-2 pl-1", className), children: [
+      isMobile ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(DockMobileTools, { tools, label: t("tutorial-smart-utility-sidebar-label") || "Accessibility menu" }) : /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)("div", { className: cn("flex items-center justify-end gap-2 pl-1", className), children: [
         features.glossary ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
           DockIconButton,
           {
@@ -51276,17 +51592,22 @@ function useAtomValueWithDelay<Value>(
             children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(BookOpen, {})
           }
         ) : null,
-        /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(TTSDockButton, {}),
-        features.signLanguage && hasPageSignLanguageVideo ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
+        features.readAloud ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
+          DockIconButton,
+          {
+            ref: audioBtnRef,
+            ariaLabel: readAloud ? t("deactivate-tts-label") || "Deactivate text to speech" : t("activate-tts-label") || "Activate text to speech",
+            pressed: readAloud,
+            onClick: toggleReadAloud,
+            children: readAloud ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(Volume2, { className: cn(isPlaying && "animate-pulse") }) : /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(VolumeX, {})
+          }
+        ) : null,
+        showSignLanguage ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
           DockIconButton,
           {
             ariaLabel: t("sign-language-label") || "Sign language",
             pressed: signLanguage,
-            onClick: () => {
-              const next = !signLanguage;
-              trackToggleEvent("SignLanguage", next);
-              setSignLanguage(next);
-            },
+            onClick: toggleSignLanguage,
             children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(Hand, {})
           }
         ) : null,
@@ -51304,29 +51625,47 @@ function useAtomValueWithDelay<Value>(
           DockIconButton,
           {
             ref: settingsBtnRef,
-            ariaLabel: t("sidebar-title") || "Settings",
+            ariaLabel: t("sidebar-settings") || "Settings",
             pressed: value === "settings",
             onClick: () => toggle("settings"),
             children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(Settings, {})
           }
         )
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
+      features.glossary ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
         DockPanel,
         {
           open: value === "glossary",
           onClose: () => setValue(""),
           anchor: glossaryBtnRef,
+          label: t("glossary-label") || "Glossary",
           side,
           children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(GlossaryContent, {})
         }
-      ),
+      ) : null,
+      features.readAloud ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
+        DockPanel,
+        {
+          open: readAloud,
+          onClose: () => {
+            stop();
+            setReadAloud(false);
+            setPlayBarVisible(false);
+          },
+          anchor: audioBtnRef,
+          side,
+          mobileVariant: "inline",
+          persistent: true,
+          children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(AudioContent, {})
+        }
+      ) : null,
       /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
         DockPanel,
         {
           open: value === "language",
           onClose: () => setValue(""),
           anchor: languageBtnRef,
+          label: t("language-label") || "Language",
           side,
           children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(LanguageContent, { onSelect: () => setValue("") })
         }
@@ -51337,48 +51676,9 @@ function useAtomValueWithDelay<Value>(
           open: value === "settings",
           onClose: () => setValue(""),
           anchor: settingsBtnRef,
+          label: t("sidebar-settings") || "Settings",
           side,
           children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(SettingsContent, {})
-        }
-      )
-    ] });
-  }
-  function TTSDockButton() {
-    const hasTTS = useAtomValue(appConfigAtom).features.readAloud;
-    const [value, setValue] = useAtom(dockMenuValueAtom);
-    const readAloud = useAtomValue(readAloudModeAtom);
-    const setPlayBarVisible = useSetAtom(playBarVisibleAtom);
-    const { isPlaying, play } = useAudioPlayerContext();
-    const { t } = useTranslation();
-    const { popoverSide: side } = useDockContext();
-    const btnRef = (0, import_react29.useRef)(null);
-    const toggle = (next) => setValue((prev) => prev === next ? "" : next);
-    const handleClick = () => {
-      setPlayBarVisible(true);
-      toggle("audio");
-      if (value != "audio") {
-        play();
-      }
-    };
-    if (!hasTTS) return null;
-    return /* @__PURE__ */ (0, import_jsx_runtime82.jsxs)(import_jsx_runtime82.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
-        DockIconButton,
-        {
-          ref: btnRef,
-          ariaLabel: readAloud ? t("deactivate-tts-label") || "Deactivate text to speech" : t("activate-tts-label") || "Activate text to speech",
-          onClick: handleClick,
-          children: readAloud ? /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(Volume2, { className: cn(isPlaying && "animate-pulse") }) : /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(VolumeX, {})
-        }
-      ),
-      /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(
-        DockPanel,
-        {
-          open: value === "audio",
-          onClose: () => setValue(""),
-          anchor: btnRef,
-          side,
-          children: /* @__PURE__ */ (0, import_jsx_runtime82.jsx)(AudioContent, {})
         }
       )
     ] });
@@ -51415,39 +51715,14 @@ function useAtomValueWithDelay<Value>(
 
   // src/features/navigation/components/PageNav.tsx
   var import_jsx_runtime84 = __toESM(require_jsx_runtime(), 1);
-  function pageRangeFromSectionId(id) {
-    const match = id.match(/^pg(\d+)/);
-    if (!match) return null;
-    const digits = match[1];
-    if (digits.length === 6) {
-      const start2 = Number.parseInt(digits.slice(0, 3), 10);
-      const end = Number.parseInt(digits.slice(3, 6), 10);
-      if (Number.isFinite(start2) && Number.isFinite(end)) return [start2, end];
-    }
-    const n = Number.parseInt(digits, 10);
-    return Number.isFinite(n) ? [n, n] : null;
-  }
-  function pageRangeForEntry(entry) {
-    const fromId = pageRangeFromSectionId(entry.section_id);
-    if (fromId) return fromId;
-    if (typeof entry.page_number === "number") {
-      return [entry.page_number, entry.page_number];
-    }
-    return null;
-  }
   function PageNav() {
     const pages = useAtomValue(pagesAtom);
-    const currentSectionId = useAtomValue(currentSectionIdAtom);
-    const currentPageFromMeta = useAtomValue(currentPageNumberAtom);
+    const pageNumber = useAtomValue(currentPageNumberAtom);
     const dockMenuValue = useAtomValue(dockMenuValueAtom);
     const setDockMenuValue = useSetAtom(dockMenuValueAtom);
     const { t } = useTranslation();
-    const idx = pages.findIndex((p) => p.section_id === currentSectionId);
-    const prev = idx > 0 ? pages[idx - 1] : void 0;
-    const next = idx >= 0 && idx < pages.length - 1 ? pages[idx + 1] : void 0;
-    const currentEntry = idx >= 0 ? pages[idx] : void 0;
-    const currentRange = currentEntry ? pageRangeForEntry(currentEntry) : null;
-    const pageNumber = currentPageFromMeta ?? currentRange?.[0] ?? null;
+    const prev = pageNumber !== null && pageNumber > 1 ? pages[pageNumber - 2] : void 0;
+    const next = pageNumber !== null ? pages[pageNumber] : void 0;
     const totalPages = pages.length;
     const go = (href) => {
       if (!href) return;
@@ -51489,6 +51764,14 @@ function useAtomValueWithDelay<Value>(
     const features = useAtomValue(appConfigAtom).features;
     const { isSpread } = useDockContext();
     const { t } = useTranslation();
+    const isMobile = useIsMobile();
+    if (isMobile) {
+      return /* @__PURE__ */ (0, import_jsx_runtime85.jsxs)(import_jsx_runtime85.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime85.jsx)(BookMetadata, { ariaLabel: t("main-menu-label") || "Main Menu" }),
+        features.showNavigationControls ? /* @__PURE__ */ (0, import_jsx_runtime85.jsx)("div", { className: "flex min-w-0 flex-1 justify-center", children: /* @__PURE__ */ (0, import_jsx_runtime85.jsx)(PageNav, {}) }) : /* @__PURE__ */ (0, import_jsx_runtime85.jsx)("div", { className: "flex-1" }),
+        /* @__PURE__ */ (0, import_jsx_runtime85.jsx)(DockMenu, {})
+      ] });
+    }
     return /* @__PURE__ */ (0, import_jsx_runtime85.jsxs)(import_jsx_runtime85.Fragment, { children: [
       features.showNavigationControls && /* @__PURE__ */ (0, import_jsx_runtime85.jsx)("div", { className: "order-2", children: /* @__PURE__ */ (0, import_jsx_runtime85.jsx)(PageNav, {}) }),
       /* @__PURE__ */ (0, import_jsx_runtime85.jsx)("div", { className: cn("order-1", isSpread && "flex-1"), children: /* @__PURE__ */ (0, import_jsx_runtime85.jsx)(
@@ -52508,10 +52791,12 @@ function useAtomValueWithDelay<Value>(
       };
       schedule();
       window.addEventListener("mousemove", onMouseMove, { passive: true });
+      window.addEventListener("pointerdown", reveal, { passive: true });
       window.addEventListener("focusin", reveal);
       return () => {
         if (timer !== void 0) window.clearTimeout(timer);
         window.removeEventListener("mousemove", onMouseMove);
+        window.removeEventListener("pointerdown", reveal);
         window.removeEventListener("focusin", reveal);
       };
     }, [autoHide, menuOpen, setHidden, dockRef]);
@@ -54165,11 +54450,7 @@ function useAtomValueWithDelay<Value>(
   }
   async function loadPagesManifest(versionParam = "") {
     const url = `./content/pages.json${versionParam ? `?v=${versionParam}` : ""}`;
-    const pages = await fetchJson(url) ?? [];
-    if (!pages.some((page) => page.section_id === "pg185_sec001")) {
-      pages.push({ section_id: "pg185_sec001", href: "pg185_sec001.html" });
-    }
-    return pages;
+    return await fetchJson(url) ?? [];
   }
   async function loadTocManifest(versionParam = "") {
     const url = `./content/toc.json${versionParam ? `?v=${versionParam}` : ""}`;
@@ -59237,11 +59518,6 @@ ${OPTION_BASE} [${MARK_ATTR}="incorrect"] {
     if (typeof window === "undefined") return false;
     return new URLSearchParams(window.location.search).get("embed") === "1";
   }
-  function readCurrentPageNumber() {
-    const meta = document.querySelector('meta[name="page-section-id"]')?.getAttribute("content");
-    const num = meta ? Number.parseInt(meta, 10) : Number.NaN;
-    return Number.isFinite(num) ? num : null;
-  }
   function applyConfiguredSettings(config) {
     const store = getDefaultStore();
     const defaults = config.defaultSettings;
@@ -59305,7 +59581,6 @@ ${OPTION_BASE} [${MARK_ATTR}="incorrect"] {
       store.set(pagesAtom, pages);
       store.set(tocAtom, toc);
       store.set(currentSectionIdAtom, readCurrentSectionId());
-      store.set(currentPageNumberAtom, readCurrentPageNumber());
       const isActivity = readIsActivityPage();
       store.set(isActivityPageAtom, isActivity);
       store.set(activityModeAtom, isActivity);
@@ -59313,7 +59588,6 @@ ${OPTION_BASE} [${MARK_ATTR}="incorrect"] {
       applyDOMTranslations();
       initAnalytics(config.analytics);
       showMainContent();
-      processGlossaryLocateHint();
       initializeStepperActivity();
       initializeQuizActivity();
       initializeMultiSelectActivity();
@@ -59333,7 +59607,12 @@ ${OPTION_BASE} [${MARK_ATTR}="incorrect"] {
     if (typeof window === "undefined") return;
     const match = window.location.hash.match(/^#glossary=(.+)$/);
     if (!match) return;
-    const word = decodeURIComponent(match[1]);
+    let word;
+    try {
+      word = decodeURIComponent(match[1]);
+    } catch {
+      return;
+    }
     history.replaceState(
       null,
       "",
@@ -59342,6 +59621,8 @@ ${OPTION_BASE} [${MARK_ATTR}="incorrect"] {
     const store = getDefaultStore();
     const entry = store.get(glossaryDataAtom)[word];
     if (!entry) return;
+    store.set(selectedGlossaryTermAtom, null);
+    store.set(dockMenuValueAtom, "");
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     const run = () => {
       const fonts = document.fonts;

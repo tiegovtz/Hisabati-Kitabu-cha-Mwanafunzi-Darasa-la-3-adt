@@ -842,7 +842,7 @@
      audited transparent counterpart exists. Missing assets keep the original. */
   const useTransparentFigureAssets = () => {
     if (page < 56) return;
-    document.querySelectorAll('#content img[src]').forEach((image) => {
+    document.querySelectorAll('#content img[src]:not(.book-cover-art-image)').forEach((image) => {
       if (image.dataset.transparentAudit || /_transparent\.png(?:$|\?)/i.test(image.src)) return;
       image.dataset.transparentAudit = 'checked';
       const original = image.getAttribute('src');

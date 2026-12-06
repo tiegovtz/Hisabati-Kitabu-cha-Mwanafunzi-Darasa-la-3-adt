@@ -1,0 +1,4194 @@
+{
+  "abakasi": {
+    "word": "abakasi",
+    "definition": "Kifaa chenye shanga zinazohamishwa ili kuonyesha namba na thamani za nafasi zake.",
+    "variations": [
+      "abakasi"
+    ],
+    "emoji": "🧮",
+    "pages": [
+      "pg000_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg036_sec001",
+      "pg037_sec001",
+      "pg049_sec001",
+      "pg050_sec001",
+      "pg051_sec001"
+    ]
+  },
+  "adhuhuri": {
+    "word": "adhuhuri",
+    "definition": "Wakati wa katikati ya mchana, karibu na saa sita mchana kwa hesabu ya Kiswahili.",
+    "variations": [
+      "adhuhuri"
+    ],
+    "emoji": "☀️",
+    "pages": [
+      "pg149_sec001"
+    ]
+  },
+  "agosti": {
+    "word": "agosti",
+    "definition": "Mwezi wa nane wa mwaka. Una siku 31.",
+    "variations": [
+      "agosti"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "akiba": {
+    "word": "akiba",
+    "definition": "Fedha au vitu vinavyowekwa pembeni ili vitumike baadaye.",
+    "variations": [
+      "akiba",
+      "kuweka akiba"
+    ],
+    "emoji": "🐖",
+    "pages": [
+      "pg159_sec001",
+      "pg171_sec001",
+      "pg178_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "alama": {
+    "word": "alama",
+    "definition": "Ishara inayowakilisha tendo, uhusiano au taarifa, kama + au =.",
+    "variations": [
+      "alama",
+      "alama ya"
+    ],
+    "emoji": "🔣",
+    "pages": [
+      "pg031_sec001",
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg046_sec001",
+      "pg051_sec001",
+      "pg098_sec001",
+      "pg100_sec001",
+      "pg104_sec001",
+      "pg110_sec001",
+      "pg116_sec001",
+      "pg141_sec001",
+      "pg159_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg164_sec001",
+      "pg165_sec001",
+      "pg181_sec001"
+    ]
+  },
+  "alasiri": {
+    "word": "alasiri",
+    "definition": "Wakati baada ya adhuhuri na kabla ya jioni.",
+    "variations": [
+      "alasiri"
+    ],
+    "emoji": "🌤️",
+    "pages": [
+      "pg149_sec001",
+      "pg151_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "alfajiri": {
+    "word": "alfajiri",
+    "definition": "Wakati wa mapema sana mwanga unapokaribia kuanza kabla ya jua kuchomoza.",
+    "variations": [
+      "alfajiri"
+    ],
+    "emoji": "🌅",
+    "pages": [
+      "pg149_sec001",
+      "pg151_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "alhamisi": {
+    "word": "alhamisi",
+    "definition": "Siku inayofuata Jumatano na kutangulia Ijumaa.",
+    "variations": [
+      "alhamisi"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg152_sec001"
+    ]
+  },
+  "aprili": {
+    "word": "aprili",
+    "definition": "Mwezi wa nne wa mwaka. Una siku 30.",
+    "variations": [
+      "aprili"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "asili": {
+    "word": "asili",
+    "definition": "Namba iliyo chini ya mstari wa sehemu. Huonyesha idadi ya vipande sawa vya kitu kizima. Katika ⅗, asili ni 5.",
+    "variations": [
+      "asili"
+    ],
+    "emoji": "◐",
+    "pages": [
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg132_sec001"
+    ]
+  },
+  "asili moja": {
+    "word": "asili moja",
+    "definition": "Sehemu zilizo na namba ileile chini ya mstari, kwa mfano ⅕ na ⅗.",
+    "variations": [
+      "asili moja",
+      "asili sawa",
+      "sehemu zenye asili moja"
+    ],
+    "emoji": "◐",
+    "pages": [
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg132_sec001"
+    ]
+  },
+  "asubuhi": {
+    "word": "asubuhi",
+    "definition": "Wakati wa mapema baada ya usiku kuisha.",
+    "variations": [
+      "asubuhi"
+    ],
+    "emoji": "🌅",
+    "pages": [
+      "pg131_sec001",
+      "pg149_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "bajeti": {
+    "word": "bajeti",
+    "definition": "Mpango wa jinsi ya kutumia au kuweka akiba ya fedha.",
+    "variations": [
+      "bajeti"
+    ],
+    "emoji": "📋",
+    "pages": [
+      "pg159_sec001"
+    ]
+  },
+  "baki": {
+    "word": "baki",
+    "definition": "Fedha au kitu kilichobaki baada ya kutoa au kutumia kiasi fulani.",
+    "variations": [
+      "baki",
+      "bakiwa",
+      "aliyobakiwa",
+      "yalibaki",
+      "iliyobaki"
+    ],
+    "emoji": "🪙",
+    "pages": [
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg130_sec001"
+    ]
+  },
+  "bei": {
+    "word": "bei",
+    "definition": "Kiasi cha fedha kinachotakiwa ili kununua bidhaa au huduma.",
+    "variations": [
+      "bei",
+      "bei ya bidhaa"
+    ],
+    "emoji": "🏷️",
+    "pages": [
+      "pg164_sec001",
+      "pg177_sec001",
+      "pg178_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "bidhaa": {
+    "word": "bidhaa",
+    "definition": "Kitu ambacho watu hununua au kuuza.",
+    "variations": [
+      "bidhaa"
+    ],
+    "emoji": "🛍️",
+    "pages": [
+      "pg097_sec001",
+      "pg164_sec001",
+      "pg171_sec001"
+    ]
+  },
+  "chapa": {
+    "word": "chapa",
+    "definition": "Vitabu vilivyochapishwa pamoja kwa wakati mmoja.",
+    "variations": [
+      "chapa"
+    ],
+    "emoji": "🖨️",
+    "pages": [
+      "pg002_sec001"
+    ]
+  },
+  "cheti cha ithibati": {
+    "word": "cheti cha ithibati",
+    "definition": "Hati inayoonyesha kuwa kitu kama kitabu kimekaguliwa na kukubaliwa rasmi.",
+    "variations": [
+      "cheti cha ithibati"
+    ],
+    "emoji": "📜",
+    "pages": [
+      "pg001_sec001"
+    ]
+  },
+  "chombo": {
+    "word": "chombo",
+    "definition": "Kitu kinachoweza kuweka au kubeba kitu kingine, kama kikombe au ndoo.",
+    "variations": [
+      "chombo",
+      "vyombo"
+    ],
+    "emoji": "🥣",
+    "pages": [
+      "pg092_sec001",
+      "pg137_sec001"
+    ]
+  },
+  "chupa": {
+    "word": "chupa",
+    "definition": "Chombo chenye mdomo mwembamba kinachotumika kuweka maji au vimiminika vingine.",
+    "variations": [
+      "chupa",
+      "chupa za maji"
+    ],
+    "emoji": "🍼",
+    "pages": [
+      "pg091_sec001",
+      "pg093_sec001",
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg098_sec001"
+    ]
+  },
+  "dakika": {
+    "word": "dakika",
+    "definition": "Kipimo cha muda chenye sekunde 60. Dakika 60 ni saa moja.",
+    "variations": [
+      "dakika"
+    ],
+    "emoji": "⏱️",
+    "pages": [
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg139_sec001",
+      "pg140_sec001",
+      "pg142_sec001",
+      "pg143_sec001",
+      "pg145_sec001",
+      "pg147_sec001",
+      "pg148_sec001",
+      "pg149_sec001",
+      "pg156_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "darasa": {
+    "word": "darasa",
+    "definition": "Kundi la wanafunzi wanaojifunza katika kiwango kimoja.",
+    "variations": [
+      "darasa",
+      "madarasa"
+    ],
+    "emoji": "🏫",
+    "pages": [
+      "pg000_sec001",
+      "pg001_sec001",
+      "pg006_sec001",
+      "pg053_sec001",
+      "pg084_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg130_sec001",
+      "pg131_sec001",
+      "pg135_sec001",
+      "pg136_sec001",
+      "pg185_sec001"
+    ]
+  },
+  "desemba": {
+    "word": "desemba",
+    "definition": "Mwezi wa kumi na mbili wa mwaka. Una siku 31.",
+    "variations": [
+      "desemba"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "duara": {
+    "word": "duara",
+    "definition": "Umbo la mviringo lisilo na pembe.",
+    "variations": [
+      "duara",
+      "maduara"
+    ],
+    "emoji": "⚪",
+    "pages": [
+      "pg022_sec001",
+      "pg065_sec001",
+      "pg107_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg111_sec001",
+      "pg118_sec001",
+      "pg119_sec001",
+      "pg121_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg141_sec001"
+    ]
+  },
+  "faida": {
+    "word": "faida",
+    "definition": "Kiasi kinachobaki ikiwa fedha za mauzo ni nyingi kuliko gharama ya kununua au kutengeneza bidhaa.",
+    "variations": [
+      "faida"
+    ],
+    "emoji": "📈",
+    "pages": [
+      "pg171_sec001",
+      "pg178_sec001",
+      "pg183_sec001"
+    ]
+  },
+  "februari": {
+    "word": "februari",
+    "definition": "Mwezi wa pili wa mwaka. Una siku 28 au siku 29 katika mwaka wenye siku 366.",
+    "variations": [
+      "februari"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg068_sec001",
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg156_sec001"
+    ]
+  },
+  "fedha": {
+    "word": "fedha",
+    "definition": "Pesa inayotumiwa kununua na kuuza bidhaa au kulipia huduma.",
+    "variations": [
+      "fedha",
+      "pesa",
+      "fedha ya tanzania"
+    ],
+    "emoji": "💰",
+    "pages": [
+      "pg003_sec001",
+      "pg005_sec001",
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg116_sec001",
+      "pg136_sec001",
+      "pg159_sec001",
+      "pg165_sec001",
+      "pg166_sec001",
+      "pg167_sec001",
+      "pg170_sec001",
+      "pg171_sec001",
+      "pg172_sec001",
+      "pg177_sec001",
+      "pg178_sec001",
+      "pg179_sec001",
+      "pg181_sec001",
+      "pg183_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "fimbo": {
+    "word": "fimbo",
+    "definition": "Kipande kirefu na chembamba cha mti au kitu kingine.",
+    "variations": [
+      "fimbo"
+    ],
+    "emoji": "🪵",
+    "pages": [
+      "pg083_sec001"
+    ]
+  },
+  "fumbo": {
+    "word": "fumbo",
+    "definition": "Tatizo la maneno linalohitaji kutumia hesabu ili kupata jibu.",
+    "variations": [
+      "fumbo",
+      "mafumbo"
+    ],
+    "emoji": "🧩",
+    "pages": [
+      "pg054_sec001",
+      "pg067_sec001",
+      "pg078_sec001",
+      "pg081_sec001",
+      "pg124_sec001",
+      "pg130_sec001",
+      "pg170_sec001",
+      "pg177_sec001"
+    ]
+  },
+  "gharama": {
+    "word": "gharama",
+    "definition": "Fedha zinazotumika kununua kitu au kufanya shughuli fulani.",
+    "variations": [
+      "gharama"
+    ],
+    "emoji": "🧾",
+    "pages": [
+      "pg080_sec001",
+      "pg164_sec001"
+    ]
+  },
+  "gramu": {
+    "word": "gramu",
+    "definition": "Kizio cha uzani. Gramu 1,000 ni kilogramu moja.",
+    "variations": [
+      "gramu"
+    ],
+    "emoji": "⚖️",
+    "pages": [
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg096_sec001",
+      "pg097_sec001",
+      "pg098_sec001"
+    ]
+  },
+  "hasara": {
+    "word": "hasara",
+    "definition": "Kiasi kinachokosekana ikiwa fedha za mauzo ni chache kuliko gharama ya kununua au kutengeneza bidhaa.",
+    "variations": [
+      "hasara"
+    ],
+    "emoji": "📉",
+    "pages": [
+      "pg171_sec001"
+    ]
+  },
+  "hatua": {
+    "word": "hatua",
+    "definition": "Sehemu moja ya mfuatano wa kazi unaofuata mpangilio maalumu.",
+    "variations": [
+      "hatua"
+    ],
+    "emoji": "👣",
+    "pages": [
+      "pg045_sec001",
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg095_sec001",
+      "pg101_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg108_sec001",
+      "pg110_sec001",
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg141_sec001",
+      "pg167_sec001",
+      "pg168_sec001",
+      "pg172_sec001",
+      "pg173_sec001"
+    ]
+  },
+  "heksagoni": {
+    "word": "heksagoni",
+    "definition": "Umbo lenye pembe sita na pande sita. Heksagoni sawia ina pande sita zinazolingana.",
+    "variations": [
+      "heksagoni"
+    ],
+    "emoji": "⬡",
+    "pages": [
+      "pg109_sec001",
+      "pg112_sec001",
+      "pg113_sec001"
+    ]
+  },
+  "hesabu": {
+    "word": "hesabu",
+    "definition": "Kazi ya kutumia namba, kama kujumlisha, kutoa au kuhesabu vitu.",
+    "variations": [
+      "hesabu"
+    ],
+    "emoji": "🧮",
+    "pages": [
+      "pg081_sec001",
+      "pg116_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "hisabati": {
+    "word": "hisabati",
+    "definition": "Somo la kutumia namba, vipimo na maumbo kuchunguza na kutatua matatizo.",
+    "variations": [
+      "hisabati",
+      "kihisabati"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg000_sec001",
+      "pg001_sec001",
+      "pg006_sec001",
+      "pg023_sec001",
+      "pg039_sec001",
+      "pg046_sec001",
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg126_sec001",
+      "pg131_sec001",
+      "pg136_sec001",
+      "pg171_sec001",
+      "pg172_sec001"
+    ]
+  },
+  "idadi": {
+    "word": "idadi",
+    "definition": "Jumla ya vitu vilivyohesabiwa katika kundi.",
+    "variations": [
+      "idadi"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg023_sec001",
+      "pg033_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg054_sec001",
+      "pg067_sec001",
+      "pg068_sec001",
+      "pg078_sec001",
+      "pg079_sec001",
+      "pg084_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg107_sec001",
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg137_sec001"
+    ]
+  },
+  "idhini": {
+    "word": "idhini",
+    "definition": "Ruhusa ya kufanya jambo, kwa mfano ruhusa ya kuchapisha kitabu.",
+    "variations": [
+      "idhini"
+    ],
+    "emoji": "✅",
+    "pages": [
+      "pg002_sec001"
+    ]
+  },
+  "ijumaa": {
+    "word": "ijumaa",
+    "definition": "Siku inayofuata Alhamisi na kutangulia Jumamosi.",
+    "variations": [
+      "ijumaa"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg151_sec001",
+      "pg152_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "isbn": {
+    "word": "isbn",
+    "definition": "Namba inayotambulisha toleo fulani la kitabu.",
+    "variations": [
+      "isbn"
+    ],
+    "emoji": "📚",
+    "pages": [
+      "pg002_sec001",
+      "pg185_sec001"
+    ]
+  },
+  "jalada": {
+    "word": "jalada",
+    "definition": "Sehemu ya nje inayofunika na kulinda kitabu.",
+    "variations": [
+      "jalada",
+      "jalada la mbele",
+      "jalada la nyuma"
+    ],
+    "emoji": "📕",
+    "pages": [
+      "pg000_sec001",
+      "pg185_sec001"
+    ]
+  },
+  "januari": {
+    "word": "januari",
+    "definition": "Mwezi wa kwanza wa mwaka. Una siku 31.",
+    "variations": [
+      "januari"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg068_sec001",
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "jedwali": {
+    "word": "jedwali",
+    "definition": "Mpangilio wa taarifa katika mistari na safu ili ziwe rahisi kusoma.",
+    "variations": [
+      "jedwali",
+      "majedwali"
+    ],
+    "emoji": "▦",
+    "pages": [
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg019_sec001",
+      "pg022_sec001",
+      "pg025_sec001",
+      "pg026_sec001",
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg039_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg071_sec001",
+      "pg094_sec001",
+      "pg138_sec001",
+      "pg149_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg166_sec001",
+      "pg167_sec001"
+    ]
+  },
+  "jibu": {
+    "word": "jibu",
+    "definition": "Matokeo ya kukokotoa au maneno yanayojibu swali.",
+    "variations": [
+      "jibu",
+      "majibu",
+      "jawabu"
+    ],
+    "emoji": "✅",
+    "pages": [
+      "pg008_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg032_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg038_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg065_sec001",
+      "pg072_sec001",
+      "pg077_sec001",
+      "pg081_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg086_sec001",
+      "pg088_sec001",
+      "pg089_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg093_sec001",
+      "pg094_sec001",
+      "pg098_sec001",
+      "pg100_sec001",
+      "pg102_sec001",
+      "pg103_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg110_sec001",
+      "pg111_sec001",
+      "pg114_sec001",
+      "pg115_sec001",
+      "pg117_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg123_sec001",
+      "pg126_sec001",
+      "pg128_sec001",
+      "pg138_sec001",
+      "pg142_sec001",
+      "pg143_sec001",
+      "pg145_sec001",
+      "pg150_sec001",
+      "pg159_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg162_sec001",
+      "pg164_sec001",
+      "pg165_sec001",
+      "pg167_sec001",
+      "pg168_sec001",
+      "pg172_sec001",
+      "pg173_sec001",
+      "pg174_sec001",
+      "pg180_sec001"
+    ]
+  },
+  "jioni": {
+    "word": "jioni",
+    "definition": "Wakati wa kuelekea mwisho wa mchana, jua linapokaribia kutua.",
+    "variations": [
+      "jioni"
+    ],
+    "emoji": "🌇",
+    "pages": [
+      "pg149_sec001",
+      "pg151_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "julai": {
+    "word": "julai",
+    "definition": "Mwezi wa saba wa mwaka. Una siku 31.",
+    "variations": [
+      "julai"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg156_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "jumamosi": {
+    "word": "jumamosi",
+    "definition": "Siku inayofuata Ijumaa na kutangulia Jumapili.",
+    "variations": [
+      "jumamosi"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg152_sec001",
+      "pg183_sec001"
+    ]
+  },
+  "jumanne": {
+    "word": "jumanne",
+    "definition": "Siku inayofuata Jumatatu na kutangulia Jumatano.",
+    "variations": [
+      "jumanne"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg152_sec001"
+    ]
+  },
+  "jumapili": {
+    "word": "jumapili",
+    "definition": "Siku inayofuata Jumamosi na kutangulia Jumatatu.",
+    "variations": [
+      "jumapili"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg152_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg156_sec001"
+    ]
+  },
+  "jumatano": {
+    "word": "jumatano",
+    "definition": "Siku inayofuata Jumanne na kutangulia Alhamisi.",
+    "variations": [
+      "jumatano"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg152_sec001"
+    ]
+  },
+  "jumatatu": {
+    "word": "jumatatu",
+    "definition": "Siku inayofuata Jumapili na kutangulia Jumanne.",
+    "variations": [
+      "jumatatu"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg152_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg183_sec001"
+    ]
+  },
+  "jumla": {
+    "word": "jumla",
+    "definition": "Jibu linalopatikana baada ya kujumlisha namba au kiasi.",
+    "variations": [
+      "jumla"
+    ],
+    "emoji": "➕",
+    "pages": [
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg054_sec001",
+      "pg067_sec001",
+      "pg068_sec001",
+      "pg069_sec001",
+      "pg078_sec001",
+      "pg082_sec001",
+      "pg116_sec001",
+      "pg117_sec001",
+      "pg121_sec001",
+      "pg124_sec001",
+      "pg125_sec001",
+      "pg135_sec001",
+      "pg158_sec001",
+      "pg170_sec001",
+      "pg171_sec001",
+      "pg172_sec001",
+      "pg177_sec001",
+      "pg183_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "juni": {
+    "word": "juni",
+    "definition": "Mwezi wa sita wa mwaka. Una siku 30.",
+    "variations": [
+      "juni"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "kadi ya namba": {
+    "word": "kadi ya namba",
+    "definition": "Kadi yenye namba inayoweza kusaidia kusoma au kupanga tarakimu.",
+    "variations": [
+      "kadi ya namba",
+      "kadi za namba"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg065_sec001"
+    ]
+  },
+  "kalenda": {
+    "word": "kalenda",
+    "definition": "Jedwali au orodha inayoonyesha mpangilio wa siku, wiki na miezi ya mwaka.",
+    "variations": [
+      "kalenda"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg138_sec001",
+      "pg153_sec001",
+      "pg154_sec001"
+    ]
+  },
+  "kamba": {
+    "word": "kamba",
+    "definition": "Uzi mnene unaotengenezwa kwa kusokota nyuzi kadhaa.",
+    "variations": [
+      "kamba",
+      "kamba ndefu"
+    ],
+    "emoji": "🪢",
+    "pages": [
+      "pg083_sec001"
+    ]
+  },
+  "kiasi": {
+    "word": "kiasi",
+    "definition": "Katika sehemu, namba iliyo juu ya mstari. Huonyesha vipande vingapi vimechukuliwa. Katika ⅗, kiasi ni 3.",
+    "variations": [
+      "kiasi",
+      "namba za kiasi"
+    ],
+    "emoji": "◐",
+    "pages": [
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg132_sec001"
+    ]
+  },
+  "kiganja": {
+    "word": "kiganja",
+    "definition": "Sehemu tambarare ya upande wa ndani wa mkono.",
+    "variations": [
+      "kiganja",
+      "viganja"
+    ],
+    "emoji": "✋",
+    "pages": [
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "kikombe": {
+    "word": "kikombe",
+    "definition": "Chombo kidogo cha kunywea au kupimia kitu kama maji.",
+    "variations": [
+      "kikombe",
+      "vikombe"
+    ],
+    "emoji": "🥤",
+    "pages": [
+      "pg045_sec001",
+      "pg089_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg095_sec001"
+    ]
+  },
+  "kikomo": {
+    "word": "kikomo",
+    "definition": "Mahali au kiasi ambapo jambo linaishia.",
+    "variations": [
+      "kikomo",
+      "vikomo"
+    ],
+    "emoji": "⏹️",
+    "pages": [
+      "pg104_sec001",
+      "pg112_sec001",
+      "pg113_sec001"
+    ]
+  },
+  "kilogramu": {
+    "word": "kilogramu",
+    "definition": "Kizio cha uzani ambacho ni sawa na gramu 1,000.",
+    "variations": [
+      "kilogramu",
+      "kilo"
+    ],
+    "emoji": "⚖️",
+    "pages": [
+      "pg068_sec001",
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg096_sec001",
+      "pg097_sec001",
+      "pg098_sec001",
+      "pg125_sec001",
+      "pg135_sec001",
+      "pg178_sec001"
+    ]
+  },
+  "kilometa": {
+    "word": "kilometa",
+    "definition": "Kizio cha kupima umbali mrefu. Kilometa moja ina meta 1,000.",
+    "variations": [
+      "kilometa",
+      "kilomita"
+    ],
+    "emoji": "🛣️",
+    "pages": [
+      "pg084_sec001",
+      "pg088_sec001",
+      "pg096_sec001"
+    ]
+  },
+  "kipande": {
+    "word": "kipande",
+    "definition": "Sehemu moja ya kitu kilichogawanywa.",
+    "variations": [
+      "kipande",
+      "vipande"
+    ],
+    "emoji": "🧩",
+    "pages": [
+      "pg015_sec001",
+      "pg086_sec001",
+      "pg088_sec001",
+      "pg090_sec001",
+      "pg096_sec001",
+      "pg097_sec001",
+      "pg098_sec001",
+      "pg099_sec001",
+      "pg101_sec001",
+      "pg102_sec001",
+      "pg103_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg115_sec001",
+      "pg116_sec001",
+      "pg118_sec001",
+      "pg120_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg130_sec001",
+      "pg131_sec001",
+      "pg133_sec001",
+      "pg135_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "kipande cha mstari": {
+    "word": "kipande cha mstari",
+    "definition": "Sehemu ya mstari mnyoofu iliyo kati ya nukta mbili zenye kikomo.",
+    "variations": [
+      "kipande cha mstari",
+      "vipande vya mstari",
+      "vipande vya mistari"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg098_sec001",
+      "pg099_sec001",
+      "pg101_sec001",
+      "pg102_sec001",
+      "pg103_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg112_sec001",
+      "pg115_sec001"
+    ]
+  },
+  "kipimio": {
+    "word": "kipimio",
+    "definition": "Kitu kinachotumiwa kupima, kama rula, chupa au mizani.",
+    "variations": [
+      "kipimio",
+      "vipimio"
+    ],
+    "emoji": "📐",
+    "pages": [
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg089_sec001",
+      "pg091_sec001",
+      "pg093_sec001",
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg098_sec001",
+      "pg138_sec001"
+    ]
+  },
+  "kipimo": {
+    "word": "kipimo",
+    "definition": "Njia au kizio cha kuonyesha ukubwa wa kitu, kama meta kwa urefu au gramu kwa uzani.",
+    "variations": [
+      "kipimo",
+      "vipimo"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg089_sec001",
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg093_sec001",
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg097_sec001",
+      "pg098_sec001",
+      "pg137_sec001"
+    ]
+  },
+  "kitabu": {
+    "word": "kitabu",
+    "definition": "Mkusanyiko wa kurasa zenye maandishi au picha, zilizounganishwa pamoja.",
+    "variations": [
+      "kitabu",
+      "vitabu"
+    ],
+    "emoji": "📘",
+    "pages": [
+      "pg000_sec001",
+      "pg001_sec001",
+      "pg002_sec001",
+      "pg004_sec001",
+      "pg005_sec001",
+      "pg006_sec001",
+      "pg045_sec001",
+      "pg068_sec001",
+      "pg090_sec001",
+      "pg100_sec001",
+      "pg102_sec001",
+      "pg126_sec001",
+      "pg136_sec001",
+      "pg171_sec001",
+      "pg178_sec001",
+      "pg185_sec001"
+    ]
+  },
+  "kivuli": {
+    "word": "kivuli",
+    "definition": "Katika hesabu, sehemu ya umbo iliyopakwa rangi ili ionekane tofauti na sehemu nyingine.",
+    "variations": [
+      "kivuli",
+      "vivuli",
+      "iliyotiwa kivuli",
+      "iliyowekewa kivuli"
+    ],
+    "emoji": "◩",
+    "pages": [
+      "pg011_sec001",
+      "pg117_sec001",
+      "pg118_sec001",
+      "pg119_sec001",
+      "pg121_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg132_sec001",
+      "pg134_sec001"
+    ]
+  },
+  "kuanza": {
+    "word": "kuanza",
+    "definition": "Kufanya jambo kwa mara ya kwanza au kuanzia mahali fulani.",
+    "variations": [
+      "kuanza",
+      "kuanzia"
+    ],
+    "emoji": "▶️",
+    "pages": [
+      "pg023_sec001",
+      "pg027_sec001",
+      "pg045_sec001",
+      "pg049_sec001",
+      "pg053_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg094_sec001",
+      "pg112_sec001",
+      "pg139_sec001",
+      "pg141_sec001",
+      "pg151_sec001",
+      "pg158_sec001",
+      "pg172_sec001"
+    ]
+  },
+  "kubadili": {
+    "word": "kubadili",
+    "definition": "Kuweka thamani ileile kwa namna nyingine, kama kubadili makumi kumi yawe mamia moja.",
+    "variations": [
+      "kubadili",
+      "badili",
+      "badilisha",
+      "kubadilisha",
+      "bila kubadili",
+      "kwa kubadili"
+    ],
+    "emoji": "🔄",
+    "pages": [
+      "pg054_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg065_sec001",
+      "pg070_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg150_sec001",
+      "pg168_sec001",
+      "pg173_sec001"
+    ]
+  },
+  "kubwa kuliko": {
+    "word": "kubwa kuliko",
+    "definition": "Kauli inayoonyesha kuwa namba moja ina thamani kubwa zaidi ya nyingine.",
+    "variations": [
+      "kubwa kuliko"
+    ],
+    "emoji": "＞",
+    "pages": [
+      "pg024_sec001",
+      "pg038_sec001",
+      "pg046_sec001",
+      "pg161_sec001",
+      "pg164_sec001"
+    ]
+  },
+  "kufafanua namba": {
+    "word": "kufafanua namba",
+    "definition": "Kuandika namba kama jumla ya thamani za tarakimu zake, kwa mfano 236 = 200 + 30 + 6.",
+    "variations": [
+      "kufafanua namba",
+      "fafanua namba",
+      "kwa kufafanua"
+    ],
+    "emoji": "🔎",
+    "pages": [
+      "pg021_sec001",
+      "pg023_sec001",
+      "pg037_sec001",
+      "pg048_sec001"
+    ]
+  },
+  "kugawa": {
+    "word": "kugawa",
+    "definition": "Kutenganisha kitu au kundi katika sehemu. Katika sehemu za kitu kizima, vipande hugawanywa kwa usawa.",
+    "variations": [
+      "kugawa",
+      "gawa",
+      "kugawanya",
+      "gawanya",
+      "mgawanyo",
+      "gawio"
+    ],
+    "emoji": "🍕",
+    "pages": [
+      "pg116_sec001",
+      "pg127_sec001",
+      "pg132_sec001"
+    ]
+  },
+  "kujumlisha": {
+    "word": "kujumlisha",
+    "definition": "Kuunganisha idadi au kiasi viwili au zaidi ili kupata jumla.",
+    "variations": [
+      "kujumlisha",
+      "jumlisha",
+      "kujumuisha"
+    ],
+    "emoji": "➕",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg052_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg066_sec001",
+      "pg067_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg081_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg124_sec001",
+      "pg132_sec001",
+      "pg167_sec001",
+      "pg168_sec001",
+      "pg170_sec001",
+      "pg173_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "kukadiria": {
+    "word": "kukadiria",
+    "definition": "Kutoa jibu la karibu kuhusu idadi, urefu au kiasi bila kupata kipimo kamili.",
+    "variations": [
+      "kukadiria",
+      "kadiria"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg083_sec001",
+      "pg097_sec001"
+    ]
+  },
+  "kulinganisha": {
+    "word": "kulinganisha",
+    "definition": "Kuchunguza vitu au namba ili kujua kama vinafanana au kipi ni kikubwa zaidi.",
+    "variations": [
+      "kulinganisha",
+      "linganisha"
+    ],
+    "emoji": "⚖️",
+    "pages": [
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg046_sec001",
+      "pg051_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg086_sec001",
+      "pg098_sec001"
+    ]
+  },
+  "kundi": {
+    "word": "kundi",
+    "definition": "Vitu kadhaa vilivyowekwa pamoja.",
+    "variations": [
+      "kundi",
+      "makundi",
+      "fungu",
+      "mafungu"
+    ],
+    "emoji": "🧺",
+    "pages": [
+      "pg033_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg096_sec001",
+      "pg116_sec001"
+    ]
+  },
+  "kuongezeka": {
+    "word": "kuongezeka",
+    "definition": "Kuwa nyingi au kubwa zaidi, kwa mfano kutoka 5 hadi 10.",
+    "variations": [
+      "kuongezeka",
+      "kuongezeka kwa",
+      "zinazoongezeka",
+      "inaongezeka"
+    ],
+    "emoji": "📈",
+    "pages": [
+      "pg044_sec001",
+      "pg045_sec001"
+    ]
+  },
+  "kupima": {
+    "word": "kupima",
+    "definition": "Kutafuta ukubwa wa kitu kwa kutumia kipimio.",
+    "variations": [
+      "kupima",
+      "pima"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg098_sec001",
+      "pg108_sec001",
+      "pg138_sec001"
+    ]
+  },
+  "kupungua": {
+    "word": "kupungua",
+    "definition": "Kuwa chache au ndogo zaidi, kwa mfano kutoka 10 hadi 5.",
+    "variations": [
+      "kupungua",
+      "zinazopungua",
+      "inapungua"
+    ],
+    "emoji": "📉",
+    "pages": [
+      "pg044_sec001"
+    ]
+  },
+  "kutoa": {
+    "word": "kutoa",
+    "definition": "Kupunguza kiasi kutoka kwenye kingine ili kupata kilichobaki au tofauti.",
+    "variations": [
+      "kutoa",
+      "toa",
+      "utatoa",
+      "utoe"
+    ],
+    "emoji": "➖",
+    "pages": [
+      "pg003_sec001",
+      "pg005_sec001",
+      "pg006_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg054_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg081_sec001",
+      "pg093_sec001",
+      "pg116_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg130_sec001",
+      "pg132_sec001",
+      "pg159_sec001",
+      "pg172_sec001",
+      "pg173_sec001",
+      "pg177_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "kuuza": {
+    "word": "kuuza",
+    "definition": "Kutoa bidhaa au huduma kwa mtu mwingine baada ya kulipwa.",
+    "variations": [
+      "kuuza",
+      "uza",
+      "aliuza",
+      "mauzo"
+    ],
+    "emoji": "🏪",
+    "pages": [
+      "pg045_sec001",
+      "pg068_sec001",
+      "pg079_sec001",
+      "pg126_sec001",
+      "pg170_sec001",
+      "pg171_sec001",
+      "pg177_sec001",
+      "pg178_sec001"
+    ]
+  },
+  "kwa kifupi": {
+    "word": "kwa kifupi",
+    "definition": "Kuandika jumla ya thamani za tarakimu kama namba moja, kwa mfano 200 + 30 + 6 kuwa 236.",
+    "variations": [
+      "kwa kifupi"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg037_sec001",
+      "pg047_sec001"
+    ]
+  },
+  "likizo": {
+    "word": "likizo",
+    "definition": "Kipindi ambacho shughuli za kawaida, kama masomo shuleni, zimesimama kwa muda.",
+    "variations": [
+      "likizo"
+    ],
+    "emoji": "🏖️",
+    "pages": [
+      "pg156_sec001"
+    ]
+  },
+  "lita": {
+    "word": "lita",
+    "definition": "Kizio cha kupima ujazo. Lita moja ina mililita 1,000.",
+    "variations": [
+      "lita"
+    ],
+    "emoji": "🫗",
+    "pages": [
+      "pg068_sec001",
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg098_sec001"
+    ]
+  },
+  "machi": {
+    "word": "machi",
+    "definition": "Mwezi wa tatu wa mwaka. Una siku 31.",
+    "variations": [
+      "machi"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "maelfu": {
+    "word": "maelfu",
+    "definition": "Vikundi vya elfu moja. Elfu moja ina mamia kumi.",
+    "variations": [
+      "maelfu",
+      "elfu"
+    ],
+    "emoji": "1️⃣",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg021_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg032_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg039_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg066_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg079_sec001",
+      "pg080_sec001",
+      "pg081_sec001",
+      "pg082_sec001",
+      "pg088_sec001",
+      "pg161_sec001",
+      "pg164_sec001",
+      "pg166_sec001",
+      "pg167_sec001",
+      "pg180_sec001",
+      "pg181_sec001"
+    ]
+  },
+  "maktaba mtandao": {
+    "word": "maktaba mtandao",
+    "definition": "Maktaba inayopatikana kwenye intaneti ili kusoma au kutafuta vitabu.",
+    "variations": [
+      "maktaba mtandao",
+      "maktaba ya mtandaoni"
+    ],
+    "emoji": "💻",
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "makumi": {
+    "word": "makumi",
+    "definition": "Nafasi iliyo kushoto ya mamoja. Kila kumi lina mamoja kumi.",
+    "variations": [
+      "makumi"
+    ],
+    "emoji": "🔟",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg021_sec001",
+      "pg023_sec001",
+      "pg029_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg047_sec001",
+      "pg049_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg066_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "makumi elfu": {
+    "word": "makumi elfu",
+    "definition": "Vikundi vya elfu kumi. Kila elfu kumi ina maelfu kumi.",
+    "variations": [
+      "makumi elfu",
+      "elfu kumi"
+    ],
+    "emoji": "🔟",
+    "pages": [
+      "pg007_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg047_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg058_sec001",
+      "pg061_sec001",
+      "pg064_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg075_sec001",
+      "pg077_sec001",
+      "pg081_sec001",
+      "pg161_sec001",
+      "pg180_sec001",
+      "pg181_sec001"
+    ]
+  },
+  "mamia": {
+    "word": "mamia",
+    "definition": "Nafasi iliyo kushoto ya makumi. Mia moja ina makumi kumi.",
+    "variations": [
+      "mamia"
+    ],
+    "emoji": "💯",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg023_sec001",
+      "pg029_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg047_sec001",
+      "pg050_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg066_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "mamia elfu": {
+    "word": "mamia elfu",
+    "definition": "Vikundi vya elfu mia moja. Kila elfu mia moja ina makumi elfu kumi.",
+    "variations": [
+      "mamia elfu",
+      "laki",
+      "malaki"
+    ],
+    "emoji": "💯",
+    "pages": [
+      "pg007_sec001",
+      "pg034_sec001",
+      "pg047_sec001",
+      "pg054_sec001",
+      "pg056_sec001",
+      "pg064_sec001",
+      "pg072_sec001",
+      "pg075_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "mamilioni": {
+    "word": "mamilioni",
+    "definition": "Vikundi vya milioni moja. Milioni moja ni 1,000,000.",
+    "variations": [
+      "mamilioni",
+      "milioni"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg007_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg047_sec001",
+      "pg048_sec001"
+    ]
+  },
+  "mamoja": {
+    "word": "mamoja",
+    "definition": "Nafasi ya kulia kabisa katika namba nzima; tarakimu yake huonyesha idadi ya moja moja.",
+    "variations": [
+      "mamoja",
+      "mamoja moja"
+    ],
+    "emoji": "1️⃣",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg023_sec001",
+      "pg029_sec001",
+      "pg034_sec001",
+      "pg047_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg066_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "maneno": {
+    "word": "maneno",
+    "definition": "Sauti au alama za maandishi zinazobeba maana. Namba inaweza kuandikwa kwa maneno, kama tano badala ya 5.",
+    "variations": [
+      "maneno",
+      "kwa maneno"
+    ],
+    "emoji": "💬",
+    "pages": [
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg034_sec001",
+      "pg036_sec001",
+      "pg046_sec001",
+      "pg048_sec001",
+      "pg081_sec001",
+      "pg143_sec001",
+      "pg146_sec001",
+      "pg147_sec001",
+      "pg157_sec001",
+      "pg165_sec001",
+      "pg166_sec001",
+      "pg167_sec001",
+      "pg181_sec001"
+    ]
+  },
+  "manunuzi": {
+    "word": "manunuzi",
+    "definition": "Tendo la kununua bidhaa au huduma kwa kulipa fedha.",
+    "variations": [
+      "manunuzi",
+      "kununua",
+      "nunua",
+      "alinunua"
+    ],
+    "emoji": "🛒",
+    "pages": [
+      "pg046_sec001",
+      "pg079_sec001",
+      "pg095_sec001",
+      "pg098_sec001",
+      "pg125_sec001",
+      "pg126_sec001",
+      "pg135_sec001",
+      "pg136_sec001",
+      "pg153_sec001",
+      "pg159_sec001",
+      "pg170_sec001",
+      "pg171_sec001",
+      "pg177_sec001",
+      "pg178_sec001",
+      "pg183_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "maudhui": {
+    "word": "maudhui",
+    "definition": "Mambo yanayoelezwa au kufundishwa katika kitabu, somo au sura.",
+    "variations": [
+      "maudhui"
+    ],
+    "emoji": "📖",
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "mchana": {
+    "word": "mchana",
+    "definition": "Wakati wenye mwanga katikati ya asubuhi na jioni.",
+    "variations": [
+      "mchana"
+    ],
+    "emoji": "☀️",
+    "pages": [
+      "pg131_sec001",
+      "pg149_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "mchele": {
+    "word": "mchele",
+    "definition": "Punje za mpunga zilizotolewa maganda yake na kutayarishwa kwa kupikwa.",
+    "variations": [
+      "mchele"
+    ],
+    "emoji": "🍚",
+    "pages": [
+      "pg089_sec001",
+      "pg090_sec001",
+      "pg098_sec001",
+      "pg171_sec001"
+    ]
+  },
+  "mchoraji": {
+    "word": "mchoraji",
+    "definition": "Mtu anayetengeneza picha kwa kuchora.",
+    "variations": [
+      "mchoraji",
+      "wachoraji"
+    ],
+    "emoji": "🖍️",
+    "pages": [
+      "pg004_sec001"
+    ]
+  },
+  "mchoro": {
+    "word": "mchoro",
+    "definition": "Picha yenye mistari, maumbo au alama inayoeleza kitu au wazo.",
+    "variations": [
+      "mchoro",
+      "michoro"
+    ],
+    "emoji": "✏️",
+    "pages": [
+      "pg006_sec001",
+      "pg009_sec001",
+      "pg018_sec001",
+      "pg022_sec001",
+      "pg036_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg102_sec001",
+      "pg103_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg108_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg111_sec001",
+      "pg113_sec001",
+      "pg114_sec001",
+      "pg115_sec001",
+      "pg118_sec001",
+      "pg119_sec001",
+      "pg120_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg123_sec001",
+      "pg126_sec001",
+      "pg128_sec001",
+      "pg134_sec001",
+      "pg139_sec001",
+      "pg140_sec001",
+      "pg152_sec001"
+    ]
+  },
+  "mei": {
+    "word": "mei",
+    "definition": "Mwezi wa tano wa mwaka. Una siku 31.",
+    "variations": [
+      "mei"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "meta": {
+    "word": "meta",
+    "definition": "Kizio cha kupima urefu. Meta moja ina sentimeta 100.",
+    "variations": [
+      "meta",
+      "mita"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg032_sec001",
+      "pg045_sec001",
+      "pg084_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg096_sec001"
+    ]
+  },
+  "mfano": {
+    "word": "mfano",
+    "definition": "Kitu au hesabu inayokuonyesha jinsi ya kufanya au kuelewa jambo.",
+    "variations": [
+      "mfano",
+      "mifano"
+    ],
+    "emoji": "📝",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg029_sec001",
+      "pg031_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg038_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg045_sec001",
+      "pg052_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg059_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg067_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg079_sec001",
+      "pg081_sec001",
+      "pg083_sec001",
+      "pg086_sec001",
+      "pg088_sec001",
+      "pg097_sec001",
+      "pg099_sec001",
+      "pg100_sec001",
+      "pg102_sec001",
+      "pg103_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg107_sec001",
+      "pg110_sec001",
+      "pg116_sec001",
+      "pg117_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg124_sec001",
+      "pg126_sec001",
+      "pg128_sec001",
+      "pg130_sec001",
+      "pg132_sec001",
+      "pg141_sec001",
+      "pg142_sec001",
+      "pg143_sec001",
+      "pg150_sec001",
+      "pg159_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg162_sec001",
+      "pg163_sec001",
+      "pg165_sec001",
+      "pg166_sec001",
+      "pg167_sec001",
+      "pg168_sec001",
+      "pg170_sec001",
+      "pg172_sec001",
+      "pg173_sec001",
+      "pg174_sec001",
+      "pg177_sec001",
+      "pg180_sec001",
+      "pg181_sec001"
+    ]
+  },
+  "mfuatano": {
+    "word": "mfuatano",
+    "definition": "Mfululizo wa vitu au namba unaozingatia utaratibu maalumu.",
+    "variations": [
+      "mfuatano",
+      "mifuatano",
+      "mfululizo"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg007_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg049_sec001",
+      "pg051_sec001",
+      "pg052_sec001",
+      "pg053_sec001"
+    ]
+  },
+  "mhariri": {
+    "word": "mhariri",
+    "definition": "Mtu anayekagua na kuboresha maandishi kabla hayajachapishwa.",
+    "variations": [
+      "mhariri",
+      "wahariri"
+    ],
+    "emoji": "📝",
+    "pages": [
+      "pg004_sec001"
+    ]
+  },
+  "mililita": {
+    "word": "mililita",
+    "definition": "Kizio kidogo cha ujazo. Mililita 1,000 ni lita moja.",
+    "variations": [
+      "mililita"
+    ],
+    "emoji": "💧",
+    "pages": [
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg098_sec001"
+    ]
+  },
+  "milimeta": {
+    "word": "milimeta",
+    "definition": "Kizio kidogo cha urefu. Milimeta 10 ni sentimeta moja.",
+    "variations": [
+      "milimeta",
+      "milimita"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg084_sec001",
+      "pg086_sec001"
+    ]
+  },
+  "mizani": {
+    "word": "mizani",
+    "definition": "Kifaa cha kupima uzani au kulinganisha uzito wa vitu viwili.",
+    "variations": [
+      "mizani",
+      "mizani ya kulinganisha"
+    ],
+    "emoji": "⚖️",
+    "pages": [
+      "pg089_sec001",
+      "pg094_sec001"
+    ]
+  },
+  "mpangilio": {
+    "word": "mpangilio",
+    "definition": "Jinsi vitu au namba zinavyowekwa kwa utaratibu fulani.",
+    "variations": [
+      "mpangilio",
+      "panga",
+      "pangilia",
+      "kupanga"
+    ],
+    "emoji": "📋",
+    "pages": [
+      "pg015_sec001",
+      "pg040_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg049_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg063_sec001",
+      "pg065_sec001",
+      "pg071_sec001",
+      "pg081_sec001",
+      "pg091_sec001",
+      "pg094_sec001",
+      "pg137_sec001"
+    ]
+  },
+  "mraba": {
+    "word": "mraba",
+    "definition": "Umbo bapa lenye pembe nne za mraba na pande nne za urefu unaolingana.",
+    "variations": [
+      "mraba",
+      "miraba"
+    ],
+    "emoji": "◼️",
+    "pages": [
+      "pg104_sec001",
+      "pg107_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg112_sec001"
+    ]
+  },
+  "msamiati": {
+    "word": "msamiati",
+    "definition": "Maneno ya lugha au somo pamoja na maana zake.",
+    "variations": [
+      "msamiati"
+    ],
+    "emoji": "📖",
+    "pages": [
+      "pg047_sec001",
+      "pg096_sec001",
+      "pg112_sec001",
+      "pg133_sec001",
+      "pg156_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "mshale": {
+    "word": "mshale",
+    "definition": "Alama yenye ncha inayoonyesha upande ambako jambo linaelekea.",
+    "variations": [
+      "mshale",
+      "mishale"
+    ],
+    "emoji": "➡️",
+    "pages": [
+      "pg065_sec001",
+      "pg102_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg112_sec001",
+      "pg138_sec001",
+      "pg139_sec001",
+      "pg140_sec001",
+      "pg141_sec001",
+      "pg142_sec001",
+      "pg143_sec001",
+      "pg147_sec001",
+      "pg148_sec001",
+      "pg156_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "mshale wa saa": {
+    "word": "mshale wa saa",
+    "definition": "Sehemu ya saa yenye mishale inayoonyesha saa, dakika au sekunde.",
+    "variations": [
+      "mshale wa saa",
+      "mishale ya saa",
+      "mshale mfupi",
+      "mshale mrefu"
+    ],
+    "emoji": "🕒",
+    "pages": [
+      "pg139_sec001",
+      "pg141_sec001",
+      "pg156_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "mstari": {
+    "word": "mstari",
+    "definition": "Alama ndefu inayoweza kuwa nyoofu au iliyopinda.",
+    "variations": [
+      "mstari",
+      "mistari"
+    ],
+    "emoji": "━",
+    "pages": [
+      "pg014_sec001",
+      "pg020_sec001",
+      "pg022_sec001",
+      "pg029_sec001",
+      "pg031_sec001",
+      "pg037_sec001",
+      "pg098_sec001",
+      "pg099_sec001",
+      "pg100_sec001",
+      "pg101_sec001",
+      "pg102_sec001",
+      "pg103_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg115_sec001",
+      "pg132_sec001"
+    ]
+  },
+  "mstari mnyoofu": {
+    "word": "mstari mnyoofu",
+    "definition": "Mstari usiopinda.",
+    "variations": [
+      "mstari mnyoofu",
+      "mistari minyoofu"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg100_sec001",
+      "pg101_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg113_sec001",
+      "pg115_sec001"
+    ]
+  },
+  "mstatili": {
+    "word": "mstatili",
+    "definition": "Umbo bapa lenye pembe nne za mraba. Pande zinazotazamana zina urefu unaolingana.",
+    "variations": [
+      "mstatili",
+      "mistatili"
+    ],
+    "emoji": "▬",
+    "pages": [
+      "pg107_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg112_sec001",
+      "pg114_sec001"
+    ]
+  },
+  "muda": {
+    "word": "muda",
+    "definition": "Kiasi cha wakati kati ya mwanzo na mwisho wa jambo.",
+    "variations": [
+      "muda",
+      "wakati"
+    ],
+    "emoji": "⏱️",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg098_sec001",
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg139_sec001",
+      "pg140_sec001",
+      "pg142_sec001",
+      "pg143_sec001",
+      "pg145_sec001",
+      "pg146_sec001",
+      "pg147_sec001",
+      "pg148_sec001",
+      "pg149_sec001",
+      "pg151_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg156_sec001",
+      "pg157_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "muhtasari": {
+    "word": "muhtasari",
+    "definition": "Maelezo mafupi kuhusu mambo makuu yanayopaswa kufundishwa katika somo.",
+    "variations": [
+      "muhtasari"
+    ],
+    "emoji": "📋",
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "mwaka": {
+    "word": "mwaka",
+    "definition": "Kipindi chenye miezi kumi na miwili.",
+    "variations": [
+      "mwaka",
+      "miaka"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg006_sec001",
+      "pg032_sec001",
+      "pg046_sec001",
+      "pg067_sec001",
+      "pg069_sec001",
+      "pg080_sec001",
+      "pg082_sec001",
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg156_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "mwaka wenye siku 366": {
+    "word": "mwaka wenye siku 366",
+    "definition": "Mwaka wenye siku 366 badala ya 365. Katika mwaka huu Februari ina siku 29.",
+    "variations": [
+      "mwaka wenye siku 366",
+      "mwaka mrefu"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "mwale": {
+    "word": "mwale",
+    "definition": "Sehemu ya mstari yenye nukta ya kuanzia inayoendelea katika upande mmoja bila kikomo.",
+    "variations": [
+      "mwale",
+      "miale"
+    ],
+    "emoji": "➡️",
+    "pages": [
+      "pg099_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg107_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg115_sec001"
+    ]
+  },
+  "mwanafunzi": {
+    "word": "mwanafunzi",
+    "definition": "Mtu anayejifunza shuleni au mahali pengine.",
+    "variations": [
+      "mwanafunzi",
+      "wanafunzi"
+    ],
+    "emoji": "🎒",
+    "pages": [
+      "pg000_sec001",
+      "pg001_sec001",
+      "pg004_sec001",
+      "pg005_sec001",
+      "pg006_sec001",
+      "pg015_sec001",
+      "pg053_sec001",
+      "pg069_sec001",
+      "pg080_sec001",
+      "pg082_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg135_sec001",
+      "pg136_sec001",
+      "pg138_sec001",
+      "pg171_sec001"
+    ]
+  },
+  "mwezi": {
+    "word": "mwezi",
+    "definition": "Mojawapo ya sehemu kumi na mbili za mwaka, kama Januari au Februari.",
+    "variations": [
+      "mwezi",
+      "miezi"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg068_sec001",
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg156_sec001",
+      "pg158_sec001",
+      "pg170_sec001",
+      "pg183_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "nafasi": {
+    "word": "nafasi",
+    "definition": "Mahali ambapo tarakimu imewekwa katika namba, kama nafasi ya mamia, makumi au mamoja.",
+    "variations": [
+      "nafasi",
+      "nafasi za tarakimu"
+    ],
+    "emoji": "📍",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg024_sec001",
+      "pg027_sec001",
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg037_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg064_sec001",
+      "pg065_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001"
+    ]
+  },
+  "namba": {
+    "word": "namba",
+    "definition": "Thamani inayoonyesha idadi, kipimo au nafasi katika mpangilio.",
+    "variations": [
+      "namba",
+      "nambari"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg026_sec001",
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg032_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg037_sec001",
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg049_sec001",
+      "pg051_sec001",
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg063_sec001",
+      "pg065_sec001",
+      "pg066_sec001",
+      "pg067_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg073_sec001",
+      "pg076_sec001",
+      "pg078_sec001",
+      "pg081_sec001",
+      "pg096_sec001",
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg122_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg132_sec001",
+      "pg140_sec001",
+      "pg141_sec001",
+      "pg143_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg172_sec001"
+    ]
+  },
+  "namba nzima": {
+    "word": "namba nzima",
+    "definition": "Namba kama 0, 1, 2 na 3 inayoendelea bila sehemu au alama ya desimali.",
+    "variations": [
+      "namba nzima"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg027_sec001",
+      "pg033_sec001",
+      "pg035_sec001",
+      "pg038_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg049_sec001",
+      "pg051_sec001",
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg060_sec001",
+      "pg063_sec001",
+      "pg067_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg073_sec001",
+      "pg076_sec001",
+      "pg078_sec001",
+      "pg081_sec001",
+      "pg172_sec001"
+    ]
+  },
+  "ndogo kuliko": {
+    "word": "ndogo kuliko",
+    "definition": "Kauli inayoonyesha kuwa namba moja ina thamani ndogo zaidi ya nyingine.",
+    "variations": [
+      "ndogo kuliko"
+    ],
+    "emoji": "＜",
+    "pages": [
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg046_sec001",
+      "pg159_sec001",
+      "pg161_sec001",
+      "pg164_sec001"
+    ]
+  },
+  "ndoo": {
+    "word": "ndoo",
+    "definition": "Chombo kinachotumiwa kubeba au kuhifadhi vitu, kama maji.",
+    "variations": [
+      "ndoo"
+    ],
+    "emoji": "🪣",
+    "pages": [
+      "pg089_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg094_sec001"
+    ]
+  },
+  "njia": {
+    "word": "njia",
+    "definition": "Utaratibu unaotumiwa kufanya kazi au kukokotoa hesabu.",
+    "variations": [
+      "njia"
+    ],
+    "emoji": "🛤️",
+    "pages": [
+      "pg006_sec001",
+      "pg009_sec001",
+      "pg035_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg046_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg059_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg066_sec001",
+      "pg067_sec001",
+      "pg068_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg079_sec001",
+      "pg081_sec001",
+      "pg095_sec001",
+      "pg117_sec001",
+      "pg122_sec001",
+      "pg124_sec001",
+      "pg128_sec001",
+      "pg130_sec001",
+      "pg132_sec001",
+      "pg156_sec001",
+      "pg165_sec001",
+      "pg168_sec001",
+      "pg170_sec001",
+      "pg174_sec001",
+      "pg177_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "noti": {
+    "word": "noti",
+    "definition": "Fedha ya karatasi maalumu yenye thamani iliyoandikwa juu yake.",
+    "variations": [
+      "noti"
+    ],
+    "emoji": "💵",
+    "pages": [
+      "pg159_sec001",
+      "pg161_sec001",
+      "pg162_sec001",
+      "pg163_sec001",
+      "pg164_sec001",
+      "pg171_sec001",
+      "pg179_sec001",
+      "pg180_sec001",
+      "pg181_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "novemba": {
+    "word": "novemba",
+    "definition": "Mwezi wa kumi na moja wa mwaka. Una siku 30.",
+    "variations": [
+      "novemba"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "nukta": {
+    "word": "nukta",
+    "definition": "Alama ndogo inayotambulisha mahali fulani. Inaweza kutajwa kwa herufi, kama nukta A.",
+    "variations": [
+      "nukta"
+    ],
+    "emoji": "•",
+    "pages": [
+      "pg099_sec001",
+      "pg100_sec001",
+      "pg101_sec001",
+      "pg102_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg115_sec001",
+      "pg139_sec001",
+      "pg165_sec001"
+    ]
+  },
+  "numerali": {
+    "word": "numerali",
+    "definition": "Namba inayoandikwa kwa kutumia tarakimu.",
+    "variations": [
+      "numerali"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg023_sec001",
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg033_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg117_sec001",
+      "pg121_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg134_sec001",
+      "pg143_sec001",
+      "pg146_sec001",
+      "pg148_sec001",
+      "pg165_sec001"
+    ]
+  },
+  "nusu": {
+    "word": "nusu",
+    "definition": "Kipande kimoja kati ya vipande viwili vilivyo sawa vya kitu kizima. Huandikwa ½.",
+    "variations": [
+      "nusu"
+    ],
+    "emoji": "◐",
+    "pages": [
+      "pg090_sec001",
+      "pg094_sec001",
+      "pg118_sec001",
+      "pg131_sec001",
+      "pg132_sec001",
+      "pg133_sec001",
+      "pg140_sec001",
+      "pg148_sec001",
+      "pg156_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "nusu saa": {
+    "word": "nusu saa",
+    "definition": "Dakika 30, ambazo ni nusu ya saa moja.",
+    "variations": [
+      "nusu saa"
+    ],
+    "emoji": "⏳",
+    "pages": [
+      "pg140_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "oktoba": {
+    "word": "oktoba",
+    "definition": "Mwezi wa kumi wa mwaka. Una siku 31.",
+    "variations": [
+      "oktoba"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "orodha": {
+    "word": "orodha",
+    "definition": "Majina au vitu vilivyoandikwa kimoja baada ya kingine.",
+    "variations": [
+      "orodha"
+    ],
+    "emoji": "📋",
+    "pages": [
+      "pg157_sec001"
+    ]
+  },
+  "pembe": {
+    "word": "pembe",
+    "definition": "Nafasi kati ya mistari au pande mbili zinazokutana.",
+    "variations": [
+      "pembe",
+      "pembe tatu",
+      "pembe sita"
+    ],
+    "emoji": "📐",
+    "pages": [
+      "pg109_sec001",
+      "pg111_sec001",
+      "pg112_sec001",
+      "pg113_sec001"
+    ]
+  },
+  "pembetatu": {
+    "word": "pembetatu",
+    "definition": "Umbo bapa lenye pande tatu na pembe tatu.",
+    "variations": [
+      "pembetatu",
+      "pembetatu tatu"
+    ],
+    "emoji": "🔺",
+    "pages": [
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg111_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg114_sec001"
+    ]
+  },
+  "picha": {
+    "word": "picha",
+    "definition": "Mwonekano wa kitu au tukio unaoweza kuonekana kwenye karatasi au skrini.",
+    "variations": [
+      "picha"
+    ],
+    "emoji": "🖼️",
+    "pages": [
+      "pg006_sec001",
+      "pg015_sec001",
+      "pg040_sec001",
+      "pg083_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg089_sec001",
+      "pg091_sec001",
+      "pg093_sec001",
+      "pg097_sec001",
+      "pg159_sec001",
+      "pg160_sec001"
+    ]
+  },
+  "robo": {
+    "word": "robo",
+    "definition": "Kipande kimoja kati ya vipande vinne vilivyo sawa vya kitu kizima. Huandikwa ¼.",
+    "variations": [
+      "robo"
+    ],
+    "emoji": "◴",
+    "pages": [
+      "pg090_sec001",
+      "pg094_sec001",
+      "pg116_sec001",
+      "pg121_sec001",
+      "pg125_sec001",
+      "pg131_sec001",
+      "pg132_sec001",
+      "pg133_sec001",
+      "pg140_sec001",
+      "pg142_sec001",
+      "pg145_sec001",
+      "pg147_sec001",
+      "pg156_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "robo saa": {
+    "word": "robo saa",
+    "definition": "Dakika 15, ambazo ni robo ya saa moja.",
+    "variations": [
+      "robo saa"
+    ],
+    "emoji": "⏳",
+    "pages": [
+      "pg140_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "robo tatu": {
+    "word": "robo tatu",
+    "definition": "Vipande vitatu kati ya vipande vinne vilivyo sawa vya kitu kizima. Huandikwa ¾.",
+    "variations": [
+      "robo tatu"
+    ],
+    "emoji": "◕",
+    "pages": [
+      "pg121_sec001",
+      "pg125_sec001",
+      "pg132_sec001",
+      "pg133_sec001"
+    ]
+  },
+  "rula": {
+    "word": "rula",
+    "definition": "Kifaa chenye alama za vipimo kinachotumika kupima urefu au kuchora mstari mnyoofu.",
+    "variations": [
+      "rula",
+      "rula ya meta"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg094_sec001",
+      "pg098_sec001",
+      "pg101_sec001",
+      "pg105_sec001",
+      "pg106_sec001",
+      "pg108_sec001"
+    ]
+  },
+  "saa": {
+    "word": "saa",
+    "definition": "Kipimo cha muda chenye dakika 60. Neno saa pia hutaja kifaa cha kuonyesha muda.",
+    "variations": [
+      "saa"
+    ],
+    "emoji": "🕒",
+    "pages": [
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg139_sec001",
+      "pg140_sec001",
+      "pg141_sec001",
+      "pg142_sec001",
+      "pg143_sec001",
+      "pg144_sec001",
+      "pg145_sec001",
+      "pg146_sec001",
+      "pg147_sec001",
+      "pg148_sec001",
+      "pg149_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg156_sec001",
+      "pg157_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "saa 12": {
+    "word": "saa 12",
+    "definition": "Mtindo unaotumia namba za saa zinazojirudia mara mbili kwa siku. Maneno kama asubuhi, mchana na usiku huonyesha kipindi.",
+    "variations": [
+      "saa 12",
+      "mtindo wa saa 12"
+    ],
+    "emoji": "🕛",
+    "pages": [
+      "pg137_sec001",
+      "pg139_sec001",
+      "pg145_sec001",
+      "pg149_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg157_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "saa 24": {
+    "word": "saa 24",
+    "definition": "Mtindo unaoandika saa za siku kuanzia 00:00 hadi 23:59, bila kuzianza tena wakati wa mchana.",
+    "variations": [
+      "saa 24",
+      "mtindo wa saa 24"
+    ],
+    "emoji": "🕛",
+    "pages": [
+      "pg137_sec001",
+      "pg148_sec001",
+      "pg149_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "sahihi": {
+    "word": "sahihi",
+    "definition": "Jibu au kipimo sahihi ndicho kilicho sawa. Neno sahihi pia humaanisha alama au jina lililoandikwa kwa mkono kuonyesha utambulisho au idhini.",
+    "variations": [
+      "sahihi"
+    ],
+    "emoji": "✍️",
+    "pages": [
+      "pg005_sec001",
+      "pg013_sec001",
+      "pg031_sec001",
+      "pg046_sec001",
+      "pg091_sec001",
+      "pg096_sec001",
+      "pg126_sec001",
+      "pg128_sec001",
+      "pg157_sec001"
+    ]
+  },
+  "sarafu": {
+    "word": "sarafu",
+    "definition": "Fedha ya madini yenye thamani iliyoandikwa au kuonyeshwa kwa alama.",
+    "variations": [
+      "sarafu"
+    ],
+    "emoji": "🪙",
+    "pages": [
+      "pg141_sec001",
+      "pg159_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg171_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "sawa na": {
+    "word": "sawa na",
+    "definition": "Kauli inayoonyesha kuwa vitu au namba mbili zina thamani au kipimo kilekile.",
+    "variations": [
+      "sawa na",
+      "ni sawa na",
+      "zilizo sawa",
+      "vilivyo sawa"
+    ],
+    "emoji": "🟰",
+    "pages": [
+      "pg022_sec001",
+      "pg086_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg116_sec001",
+      "pg118_sec001",
+      "pg120_sec001",
+      "pg121_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg130_sec001",
+      "pg132_sec001",
+      "pg133_sec001",
+      "pg135_sec001"
+    ]
+  },
+  "sehemu": {
+    "word": "sehemu",
+    "definition": "Kipande au vipande kati ya vipande sawa vya kitu kizima, kama nusu au robo.",
+    "variations": [
+      "sehemu",
+      "sehemu za maumbo"
+    ],
+    "emoji": "◐",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg116_sec001",
+      "pg117_sec001",
+      "pg118_sec001",
+      "pg119_sec001",
+      "pg120_sec001",
+      "pg121_sec001",
+      "pg124_sec001",
+      "pg125_sec001",
+      "pg126_sec001",
+      "pg127_sec001",
+      "pg128_sec001",
+      "pg130_sec001",
+      "pg131_sec001",
+      "pg132_sec001",
+      "pg134_sec001",
+      "pg135_sec001",
+      "pg136_sec001"
+    ]
+  },
+  "sekunde": {
+    "word": "sekunde",
+    "definition": "Kipimo kidogo cha muda. Sekunde 60 ni dakika moja.",
+    "variations": [
+      "sekunde"
+    ],
+    "emoji": "⏱️",
+    "pages": [
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg139_sec001",
+      "pg141_sec001"
+    ]
+  },
+  "senti": {
+    "word": "senti",
+    "definition": "Sehemu ya shilingi. Senti 100 zinafanya shilingi moja.",
+    "variations": [
+      "senti",
+      "st"
+    ],
+    "emoji": "🪙",
+    "pages": [
+      "pg159_sec001",
+      "pg165_sec001",
+      "pg166_sec001",
+      "pg167_sec001",
+      "pg168_sec001",
+      "pg169_sec001",
+      "pg171_sec001",
+      "pg172_sec001",
+      "pg173_sec001",
+      "pg174_sec001",
+      "pg175_sec001",
+      "pg176_sec001",
+      "pg178_sec001",
+      "pg179_sec001",
+      "pg181_sec001",
+      "pg182_sec001",
+      "pg183_sec001"
+    ]
+  },
+  "sentimeta": {
+    "word": "sentimeta",
+    "definition": "Kizio cha urefu. Sentimeta moja ina milimeta 10; sentimeta 100 ni meta moja.",
+    "variations": [
+      "sentimeta",
+      "sentimita"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg087_sec001",
+      "pg096_sec001"
+    ]
+  },
+  "septemba": {
+    "word": "septemba",
+    "definition": "Mwezi wa tisa wa mwaka. Una siku 30.",
+    "variations": [
+      "septemba"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001"
+    ]
+  },
+  "shilingi": {
+    "word": "shilingi",
+    "definition": "Kizio kikuu cha fedha ya Tanzania. Shilingi moja ni senti 100.",
+    "variations": [
+      "shilingi",
+      "sh"
+    ],
+    "emoji": "🪙",
+    "pages": [
+      "pg080_sec001",
+      "pg141_sec001",
+      "pg159_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg164_sec001",
+      "pg165_sec001",
+      "pg166_sec001",
+      "pg167_sec001",
+      "pg168_sec001",
+      "pg169_sec001",
+      "pg170_sec001",
+      "pg171_sec001",
+      "pg172_sec001",
+      "pg173_sec001",
+      "pg174_sec001",
+      "pg175_sec001",
+      "pg176_sec001",
+      "pg177_sec001",
+      "pg178_sec001",
+      "pg179_sec001",
+      "pg180_sec001",
+      "pg181_sec001",
+      "pg182_sec001",
+      "pg183_sec001",
+      "pg184_sec001"
+    ]
+  },
+  "shukurani": {
+    "word": "shukurani",
+    "definition": "Maneno ya kumshukuru mtu kwa msaada au mchango wake.",
+    "variations": [
+      "shukurani",
+      "shukrani"
+    ],
+    "emoji": "🙏",
+    "pages": [
+      "pg003_sec001",
+      "pg004_sec001",
+      "pg005_sec001"
+    ]
+  },
+  "sifuri": {
+    "word": "sifuri",
+    "definition": "Tarakimu 0. Inaonyesha hakuna kitu katika nafasi au kundi fulani.",
+    "variations": [
+      "sifuri"
+    ],
+    "emoji": "0️⃣",
+    "pages": [
+      "pg047_sec001"
+    ]
+  },
+  "siku": {
+    "word": "siku",
+    "definition": "Kipindi cha saa 24. Wiki moja ina siku saba.",
+    "variations": [
+      "siku"
+    ],
+    "emoji": "📅",
+    "pages": [
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg079_sec001",
+      "pg095_sec001",
+      "pg104_sec001",
+      "pg107_sec001",
+      "pg126_sec001",
+      "pg136_sec001",
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg149_sec001",
+      "pg151_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg154_sec001",
+      "pg155_sec001",
+      "pg156_sec001",
+      "pg158_sec001",
+      "pg159_sec001",
+      "pg167_sec001",
+      "pg177_sec001",
+      "pg183_sec001"
+    ]
+  },
+  "stadi": {
+    "word": "stadi",
+    "definition": "Uwezo unaopatikana kwa kujifunza na kufanya mazoezi.",
+    "variations": [
+      "stadi"
+    ],
+    "emoji": "🧰",
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "sura": {
+    "word": "sura",
+    "definition": "Sehemu ya kitabu inayozungumzia mada kuu moja.",
+    "variations": [
+      "sura"
+    ],
+    "emoji": "📖",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg054_sec001",
+      "pg083_sec001",
+      "pg099_sec001",
+      "pg116_sec001",
+      "pg137_sec001",
+      "pg159_sec001"
+    ]
+  },
+  "taasisi": {
+    "word": "taasisi",
+    "definition": "Shirika lililoanzishwa kufanya kazi fulani kwa jamii.",
+    "variations": [
+      "taasisi"
+    ],
+    "emoji": "🏫",
+    "pages": [
+      "pg001_sec001",
+      "pg002_sec001",
+      "pg004_sec001",
+      "pg005_sec001",
+      "pg006_sec001",
+      "pg185_sec001"
+    ]
+  },
+  "tarakimu": {
+    "word": "tarakimu",
+    "definition": "Namba kumi za mwanzo 0, 1, 2, 3, 4, 5, 6, 7, 8, na 9. Hutumiwa kuandika namba.",
+    "variations": [
+      "tarakimu"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg027_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg037_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg049_sec001",
+      "pg050_sec001",
+      "pg051_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg065_sec001",
+      "pg069_sec001",
+      "pg071_sec001",
+      "pg081_sec001",
+      "pg096_sec001",
+      "pg139_sec001",
+      "pg149_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "thamani": {
+    "word": "thamani",
+    "definition": "Kiasi ambacho namba, tarakimu, noti au sarafu inawakilisha.",
+    "variations": [
+      "thamani"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg024_sec001",
+      "pg027_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg037_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg065_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg087_sec001",
+      "pg128_sec001",
+      "pg159_sec001",
+      "pg161_sec001",
+      "pg164_sec001",
+      "pg165_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "thamani ya nafasi": {
+    "word": "thamani ya nafasi",
+    "definition": "Thamani ya nafasi ya tarakimu katika namba, kama moja, kumi, mia au elfu.",
+    "variations": [
+      "thamani ya nafasi",
+      "thamani za nafasi",
+      "thamani ya nafasi ya tarakimu",
+      "thamani za nafasi za tarakimu"
+    ],
+    "emoji": "🧮",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg024_sec001",
+      "pg027_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg037_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg065_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001"
+    ]
+  },
+  "thamani ya tarakimu": {
+    "word": "thamani ya tarakimu",
+    "definition": "Kiasi ambacho tarakimu inawakilisha kutokana na nafasi yake katika namba. Katika 35, thamani ya 3 ni 30.",
+    "variations": [
+      "thamani ya tarakimu",
+      "thamani za tarakimu"
+    ],
+    "emoji": "🧮",
+    "pages": [
+      "pg007_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg024_sec001",
+      "pg035_sec001",
+      "pg037_sec001",
+      "pg046_sec001"
+    ]
+  },
+  "theluthi": {
+    "word": "theluthi",
+    "definition": "Kipande kimoja kati ya vipande vitatu vilivyo sawa vya kitu kizima. Huandikwa ⅓.",
+    "variations": [
+      "theluthi"
+    ],
+    "emoji": "◔",
+    "pages": [
+      "pg116_sec001",
+      "pg132_sec001",
+      "pg133_sec001"
+    ]
+  },
+  "theluthi mbili": {
+    "word": "theluthi mbili",
+    "definition": "Vipande viwili kati ya vipande vitatu vilivyo sawa vya kitu kizima. Huandikwa ⅔.",
+    "variations": [
+      "theluthi mbili"
+    ],
+    "emoji": "◕",
+    "pages": [
+      "pg133_sec001"
+    ]
+  },
+  "tofauti": {
+    "word": "tofauti",
+    "definition": "Matokeo ya kutoa namba ndogo kutoka kwenye kubwa ili kujua kiasi kilichopo kati yake.",
+    "variations": [
+      "tofauti"
+    ],
+    "emoji": "➖",
+    "pages": [
+      "pg054_sec001",
+      "pg116_sec001",
+      "pg131_sec001",
+      "pg159_sec001",
+      "pg161_sec001"
+    ]
+  },
+  "tofauti ya fedha": {
+    "word": "tofauti ya fedha",
+    "definition": "Kiasi kinachobaki baada ya kutoa kiasi kimoja cha fedha kutoka kwenye kingine.",
+    "variations": [
+      "tofauti ya fedha",
+      "kutoa fedha"
+    ],
+    "emoji": "➖",
+    "pages": [
+      "pg005_sec001",
+      "pg159_sec001",
+      "pg172_sec001",
+      "pg177_sec001",
+      "pg179_sec001"
+    ]
+  },
+  "toleo": {
+    "word": "toleo",
+    "definition": "Aina ya kitabu iliyotayarishwa na kuchapishwa wakati fulani.",
+    "variations": [
+      "toleo",
+      "matoleo"
+    ],
+    "emoji": "📚",
+    "pages": [
+      "pg002_sec001",
+      "pg006_sec001"
+    ]
+  },
+  "uchapishaji": {
+    "word": "uchapishaji",
+    "definition": "Kazi ya kutengeneza nakala za kitabu, gazeti au maandishi.",
+    "variations": [
+      "uchapishaji",
+      "kuchapisha"
+    ],
+    "emoji": "🖨️",
+    "pages": [
+      "pg002_sec001",
+      "pg005_sec001",
+      "pg068_sec001"
+    ]
+  },
+  "uelekeo": {
+    "word": "uelekeo",
+    "definition": "Upande ambao kitu kinaonyesha au kinaelekea.",
+    "variations": [
+      "uelekeo",
+      "mwelekeo"
+    ],
+    "emoji": "🧭",
+    "pages": [
+      "pg105_sec001",
+      "pg112_sec001"
+    ]
+  },
+  "ujazo": {
+    "word": "ujazo",
+    "definition": "Kiasi cha nafasi kilichochukuliwa na kitu.",
+    "variations": [
+      "ujazo",
+      "ujazo wa maji"
+    ],
+    "emoji": "🫗",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg083_sec001",
+      "pg091_sec001",
+      "pg092_sec001",
+      "pg093_sec001",
+      "pg094_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg098_sec001"
+    ]
+  },
+  "ulalo": {
+    "word": "ulalo",
+    "definition": "Mwelekeo wa kutoka upande mmoja kwenda upande mwingine, kama kushoto kwenda kulia.",
+    "variations": [
+      "ulalo",
+      "kwa ulalo"
+    ],
+    "emoji": "↔️",
+    "pages": [
+      "pg026_sec001",
+      "pg029_sec001",
+      "pg031_sec001",
+      "pg054_sec001",
+      "pg060_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "umahiri": {
+    "word": "umahiri",
+    "definition": "Uwezo wa kutumia maarifa na stadi kufanya jambo vizuri.",
+    "variations": [
+      "umahiri"
+    ],
+    "emoji": "🌟",
+    "pages": [
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg054_sec001",
+      "pg083_sec001",
+      "pg099_sec001",
+      "pg110_sec001",
+      "pg116_sec001",
+      "pg137_sec001",
+      "pg159_sec001"
+    ]
+  },
+  "umbali": {
+    "word": "umbali",
+    "definition": "Kiasi cha nafasi kati ya sehemu mbili.",
+    "variations": [
+      "umbali"
+    ],
+    "emoji": "↔️",
+    "pages": [
+      "pg083_sec001",
+      "pg088_sec001",
+      "pg096_sec001",
+      "pg098_sec001",
+      "pg100_sec001",
+      "pg101_sec001"
+    ]
+  },
+  "umbo": {
+    "word": "umbo",
+    "definition": "Jinsi kitu kinavyoonekana kwa kuangalia mistari, pande au mipaka yake.",
+    "variations": [
+      "umbo",
+      "maumbo"
+    ],
+    "emoji": "🔷",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg099_sec001",
+      "pg104_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg111_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg114_sec001",
+      "pg115_sec001",
+      "pg117_sec001",
+      "pg121_sec001",
+      "pg132_sec001"
+    ]
+  },
+  "umbo bapa": {
+    "word": "umbo bapa",
+    "definition": "Umbo lenye urefu na upana bila unene, kama mraba au pembetatu.",
+    "variations": [
+      "umbo bapa",
+      "maumbo bapa"
+    ],
+    "emoji": "🔷",
+    "pages": [
+      "pg099_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg111_sec001",
+      "pg112_sec001",
+      "pg114_sec001",
+      "pg115_sec001"
+    ]
+  },
+  "upana": {
+    "word": "upana",
+    "definition": "Kipimo kutoka upande mmoja wa kitu hadi upande wa pili, kwa kuvuka kitu hicho.",
+    "variations": [
+      "upana"
+    ],
+    "emoji": "↔️",
+    "pages": [
+      "pg099_sec001",
+      "pg107_sec001"
+    ]
+  },
+  "upande": {
+    "word": "upande",
+    "definition": "Sehemu ya mpaka wa umbo. Pembetatu ina pande tatu.",
+    "variations": [
+      "upande",
+      "pande"
+    ],
+    "emoji": "📐",
+    "pages": [
+      "pg100_sec001",
+      "pg102_sec001",
+      "pg104_sec001",
+      "pg105_sec001",
+      "pg107_sec001",
+      "pg109_sec001",
+      "pg110_sec001",
+      "pg112_sec001",
+      "pg160_sec001",
+      "pg161_sec001",
+      "pg162_sec001",
+      "pg163_sec001",
+      "pg164_sec001",
+      "pg180_sec001",
+      "pg181_sec001"
+    ]
+  },
+  "urefu": {
+    "word": "urefu",
+    "definition": "Umbali kutoka sehemu moja hadi nyingine.",
+    "variations": [
+      "urefu",
+      "mrefu",
+      "kirefu"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg032_sec001",
+      "pg035_sec001",
+      "pg045_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg098_sec001",
+      "pg099_sec001",
+      "pg101_sec001",
+      "pg104_sec001",
+      "pg107_sec001",
+      "pg108_sec001",
+      "pg109_sec001",
+      "pg112_sec001",
+      "pg113_sec001",
+      "pg138_sec001",
+      "pg139_sec001",
+      "pg141_sec001",
+      "pg153_sec001",
+      "pg156_sec001",
+      "pg157_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "usiku": {
+    "word": "usiku",
+    "definition": "Wakati wa giza kati ya jioni na asubuhi.",
+    "variations": [
+      "usiku"
+    ],
+    "emoji": "🌙",
+    "pages": [
+      "pg149_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg158_sec001"
+    ]
+  },
+  "utangulizi": {
+    "word": "utangulizi",
+    "definition": "Maelezo ya mwanzo yanayoonyesha utakachojifunza.",
+    "variations": [
+      "utangulizi"
+    ],
+    "emoji": "📖",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg054_sec001",
+      "pg083_sec001",
+      "pg099_sec001",
+      "pg116_sec001",
+      "pg137_sec001",
+      "pg159_sec001"
+    ]
+  },
+  "uzani": {
+    "word": "uzani",
+    "definition": "Uzito wa kitu.",
+    "variations": [
+      "uzani",
+      "uzito"
+    ],
+    "emoji": "⚖️",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001",
+      "pg083_sec001",
+      "pg089_sec001",
+      "pg090_sec001",
+      "pg091_sec001",
+      "pg095_sec001",
+      "pg096_sec001",
+      "pg097_sec001",
+      "pg098_sec001",
+      "pg125_sec001",
+      "pg135_sec001"
+    ]
+  },
+  "vipimio rasmi": {
+    "word": "vipimio rasmi",
+    "definition": "Vipimio vinavyotumia vizio vinavyokubalika na wote, kama rula yenye sentimeta.",
+    "variations": [
+      "vipimio rasmi",
+      "kipimio rasmi"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg089_sec001",
+      "pg091_sec001",
+      "pg093_sec001"
+    ]
+  },
+  "vipimio visivyo rasmi": {
+    "word": "vipimio visivyo rasmi",
+    "definition": "Vitu kama kiganja au hatua za miguu vinavyotumika kukadiria vipimo. Ukubwa wake unaweza kutofautiana.",
+    "variations": [
+      "vipimio visivyo rasmi",
+      "kipimio kisicho rasmi"
+    ],
+    "emoji": "✋",
+    "pages": [
+      "pg083_sec001",
+      "pg089_sec001",
+      "pg091_sec001"
+    ]
+  },
+  "waandishi": {
+    "word": "waandishi",
+    "definition": "Watu wanaotunga na kuandika kitabu au taarifa.",
+    "variations": [
+      "waandishi",
+      "mwandishi"
+    ],
+    "emoji": "✍️",
+    "pages": [
+      "pg004_sec001"
+    ]
+  },
+  "wiki": {
+    "word": "wiki",
+    "definition": "Kipindi cha siku saba mfululizo.",
+    "variations": [
+      "wiki"
+    ],
+    "emoji": "🗓️",
+    "pages": [
+      "pg053_sec001",
+      "pg137_sec001",
+      "pg138_sec001",
+      "pg152_sec001",
+      "pg153_sec001",
+      "pg156_sec001"
+    ]
+  },
+  "wima": {
+    "word": "wima",
+    "definition": "Mwelekeo wa kutoka juu kwenda chini au kutoka chini kwenda juu.",
+    "variations": [
+      "wima",
+      "kwa wima"
+    ],
+    "emoji": "↕️",
+    "pages": [
+      "pg026_sec001",
+      "pg054_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg063_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "yaliyomo": {
+    "word": "yaliyomo",
+    "definition": "Orodha ya sura au mada za kitabu na kurasa zinapoanzia.",
+    "variations": [
+      "yaliyomo"
+    ],
+    "emoji": "📋",
+    "pages": [
+      "pg003_sec001",
+      "pg006_sec001"
+    ]
+  },
+  "zoezi": {
+    "word": "zoezi",
+    "definition": "Kazi ya kufanya ili kujipima na kujifunza zaidi.",
+    "variations": [
+      "zoezi",
+      "mazoezi"
+    ],
+    "emoji": "📝",
+    "pages": [
+      "pg006_sec001",
+      "pg009_sec001",
+      "pg017_sec001",
+      "pg020_sec001",
+      "pg022_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg026_sec001",
+      "pg029_sec001",
+      "pg036_sec001",
+      "pg038_sec001",
+      "pg044_sec001",
+      "pg047_sec001",
+      "pg057_sec001",
+      "pg059_sec001",
+      "pg062_sec001",
+      "pg065_sec001",
+      "pg068_sec001",
+      "pg071_sec001",
+      "pg073_sec001",
+      "pg075_sec001",
+      "pg077_sec001",
+      "pg079_sec001",
+      "pg081_sec001",
+      "pg087_sec001",
+      "pg088_sec001",
+      "pg090_sec001",
+      "pg094_sec001",
+      "pg096_sec001",
+      "pg104_sec001",
+      "pg106_sec001",
+      "pg108_sec001",
+      "pg111_sec001",
+      "pg113_sec001",
+      "pg118_sec001",
+      "pg122_sec001",
+      "pg125_sec001",
+      "pg129_sec001",
+      "pg131_sec001",
+      "pg133_sec001",
+      "pg136_sec001",
+      "pg138_sec001",
+      "pg145_sec001",
+      "pg150_sec001",
+      "pg151_sec001",
+      "pg153_sec001",
+      "pg156_sec001",
+      "pg157_sec001",
+      "pg160_sec001",
+      "pg162_sec001",
+      "pg164_sec001",
+      "pg166_sec001",
+      "pg169_sec001",
+      "pg171_sec001",
+      "pg174_sec001",
+      "pg178_sec001",
+      "pg180_sec001"
+    ]
+  },
+  "zoezi la marudio": {
+    "word": "zoezi la marudio",
+    "definition": "Zoezi la kukumbuka na kutumia mambo yaliyofundishwa kabla.",
+    "variations": [
+      "zoezi la marudio"
+    ],
+    "emoji": "🔁",
+    "pages": [
+      "pg047_sec001",
+      "pg081_sec001",
+      "pg096_sec001",
+      "pg113_sec001",
+      "pg133_sec001",
+      "pg157_sec001",
+      "pg180_sec001"
+    ]
+  }
+}
